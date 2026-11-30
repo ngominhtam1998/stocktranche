@@ -1,0 +1,14 @@
+{
+  "name": "stocktranche-base",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "StockTranche: B20-Native Senior/Junior Equity Tranche & Buffered Structured-Note Protocol on Base",
+  "scripts": {
+    "fetch:market": "node engine/fetch_and_price.mjs",
+    "test": "node --test engine/tranche.test.mjs",
+    "test:contracts": "forge test --root contracts -vv",
+    "test:all": "npm test && npm run test:contracts"
+  },
+  "license": "MIT"
+}

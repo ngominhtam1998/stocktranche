@@ -1,0 +1,433 @@
+{
+  "generatedAt": "2026-11-30T13:42:22.088Z",
+  "network": "Base Sepolia",
+  "chainId": 84532,
+  "rpcUrl": "https://sepolia.base.org",
+  "explorerBase": "https://sepolia.basescan.org",
+  "deployer": "0x338eE75b063883A23BFC1b8928a0b282df9C864C",
+  "gasSummary": {
+    "txCount": 32,
+    "totalGasUsed": 7857245,
+    "balanceBeforeEth": "0.000821954509294591",
+    "balanceAfterEth": "0.000777290350464717",
+    "ethSpent": "0.000044664"
+  },
+  "contracts": {
+    "TranchePolicyRegistry": {
+      "address": "0x3c350fc59abe36fde8099c2a09eaf0d23c6ec8dd",
+      "explorerUrl": "https://sepolia.basescan.org/address/0x3c350fc59abe36fde8099c2a09eaf0d23c6ec8dd"
+    },
+    "EquityNavFeedOracle": {
+      "address": "0x8ce8f256ccc83ee9b114b26407f158db0f886f21",
+      "explorerUrl": "https://sepolia.basescan.org/address/0x8ce8f256ccc83ee9b114b26407f158db0f886f21"
+    },
+    "B20CollateralEquity_NVDAc": {
+      "address": "0xa82E504DAd4A440Da618b2a78EEEd9D48c296b2f",
+      "mainnetMirror": "0xb20000000000000000000078ee7ce2fE4908108C",
+      "mainnetNavFeed": "0x04689a41629776563E6822F76f2e57D148d28513",
+      "explorerUrl": "https://sepolia.basescan.org/address/0xa82E504DAd4A440Da618b2a78EEEd9D48c296b2f"
+    },
+    "B20CollateralEquity_SANc": {
+      "address": "0xbDc305Daa9995843E78C5b1204407C8f3e78B646",
+      "mainnetMirror": "0xB20000000000000000000017BB66E9301E913A99",
+      "explorerUrl": "https://sepolia.basescan.org/address/0xbDc305Daa9995843E78C5b1204407C8f3e78B646"
+    },
+    "StockTrancheEngine": {
+      "address": "0x183482cdB908Bd6a08Fc4b52271d02FCbE7598E8",
+      "explorerUrl": "https://sepolia.basescan.org/address/0x183482cdB908Bd6a08Fc4b52271d02FCbE7598E8"
+    }
+  },
+  "complianceProof": {
+    "attestedNonUs": [
+      {
+        "address": "0x338eE75b063883A23BFC1b8928a0b282df9C864C",
+        "jurisdiction": "SG"
+      },
+      {
+        "address": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+        "jurisdiction": "GB"
+      }
+    ],
+    "blockedUsAddress": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+    "usRevertVerifiedOnChain": true
+  },
+  "splitProofOnChain": {
+    "asset": "NVDAc",
+    "splitType": "2:1 Live Corporate Action Split",
+    "preSplitNavUsd": 147.0341,
+    "postSplitNavUsd": 73.51705,
+    "preSplitMultiplier": 1.000538,
+    "postSplitMultiplier": 2.001076,
+    "normalizedEconomicPriceUsd": 147.1132,
+    "economicDriftBps": 0,
+    "naiveVaultSeniorUsd": 14703.41,
+    "naiveVaultJuniorUsd": 0,
+    "stockTrancheSeniorUsd": 14784.88,
+    "stockTrancheJuniorUsd": 14637.76
+  },
+  "epochs": [
+    {
+      "epochId": 1,
+      "seriesLabel": "NVDAc-Waterfall-Proof-01",
+      "mode": "WATERFALL_TRANCHE",
+      "state": "SETTLED",
+      "collateralSymbol": "NVDAc",
+      "collateralAddress": "0xa82E504DAd4A440Da618b2a78EEEd9D48c296b2f",
+      "seniorDepositRaw": 100,
+      "juniorDepositRaw": 100,
+      "seniorCouponBps": 50,
+      "startNavUsd": 147.0341,
+      "startMultiplier": 1.000538,
+      "startEconomicPriceUsd": 147.1132,
+      "endNavUsd": 80.86875,
+      "endMultiplier": 2.001076,
+      "endEconomicPriceUsd": 161.8245,
+      "realEconomicReturnPct": 10,
+      "seniorPayoutUsd": 14784.88,
+      "juniorPayoutUsd": 17580.03,
+      "seniorRawClaimed": 91.363636,
+      "juniorRawClaimed": 108.636364,
+      "seniorReturnPct": 0.5,
+      "juniorReturnPct": 19.5,
+      "conservationExact": true
+    },
+    {
+      "epochId": 2,
+      "seriesLabel": "SANc-BufferedCollar-30D-Live",
+      "mode": "BUFFERED_COLLAR",
+      "state": "ACTIVE",
+      "collateralSymbol": "SANc",
+      "collateralAddress": "0xbDc305Daa9995843E78C5b1204407C8f3e78B646",
+      "seniorDepositRaw": 500,
+      "juniorDepositRaw": 500,
+      "bufferBps": 1500,
+      "upsideCapBps": 1200,
+      "startNavUsd": 10,
+      "startMultiplier": 1.010571,
+      "startEconomicPriceUsd": 10.10571078,
+      "maturityIso": "2026-12-30T13:42:06.000Z"
+    }
+  ],
+  "transactions": [
+    {
+      "step": 1,
+      "action": "Deploy TranchePolicyRegistry",
+      "category": "deploy",
+      "target": "0x3c350fc59abe36fde8099c2a09eaf0d23c6ec8dd",
+      "txHash": "0xca90028efbb250082aa80985d7eafd6c71966a06f2801bfb225cc0e561c6533e",
+      "blockNumber": 65618809,
+      "gasUsed": 672618,
+      "explorerUrl": "https://sepolia.basescan.org/tx/0xca90028efbb250082aa80985d7eafd6c71966a06f2801bfb225cc0e561c6533e"
+    },
+    {
+      "step": 2,
+      "action": "Deploy EquityNavFeedOracle",
+      "category": "deploy",
+      "target": "0x8ce8f256ccc83ee9b114b26407f158db0f886f21",
+      "txHash": "0x37796aab3e871486fa2bb0b0b5247cf97e22e286adbccd04fb8fd01a68b08c03",
+      "blockNumber": 65618914,
+      "gasUsed": 659733,
+      "explorerUrl": "https://sepolia.basescan.org/tx/0x37796aab3e871486fa2bb0b0b5247cf97e22e286adbccd04fb8fd01a68b08c03"
+    },
+    {
+      "step": 3,
+      "action": "Deploy B20CollateralEquity (NVDAc)",
+      "category": "deploy",
+      "target": "0xa82E504DAd4A440Da618b2a78EEEd9D48c296b2f",
+      "txHash": "0x94ea17fdb93f73e3adc3f4fe6382ee6f0a578d52c898d842940d6b49a44b3567",
+      "blockNumber": 65620315,
+      "gasUsed": 930569,
+      "explorerUrl": "https://sepolia.basescan.org/tx/0x94ea17fdb93f73e3adc3f4fe6382ee6f0a578d52c898d842940d6b49a44b3567"
+    },
+    {
+      "step": 4,
+      "action": "Deploy B20CollateralEquity (SANc)",
+      "category": "deploy",
+      "target": "0xbDc305Daa9995843E78C5b1204407C8f3e78B646",
+      "txHash": "0x6d5c96269a69dd81098871cc5be87e0c792557de2d3d7b09c54b9d62a3049f9c",
+      "blockNumber": 65620348,
+      "gasUsed": 930593,
+      "explorerUrl": "https://sepolia.basescan.org/tx/0x6d5c96269a69dd81098871cc5be87e0c792557de2d3d7b09c54b9d62a3049f9c"
+    },
+    {
+      "step": 5,
+      "action": "Deploy StockTrancheEngine",
+      "category": "deploy",
+      "target": "0x183482cdB908Bd6a08Fc4b52271d02FCbE7598E8",
+      "txHash": "0xa8bdeab93dbaa1e95ff2995d28592e4a440c7e7a5559479ecb396108d811df8f",
+      "blockNumber": 65620382,
+      "gasUsed": 2078404,
+      "explorerUrl": "https://sepolia.basescan.org/tx/0xa8bdeab93dbaa1e95ff2995d28592e4a440c7e7a5559479ecb396108d811df8f"
+    },
+    {
+      "step": 6,
+      "action": "Authorize StockTrancheEngine on EquityNavFeedOracle",
+      "category": "config",
+      "target": "0x8ce8f256ccc83ee9b114b26407f158db0f886f21",
+      "txHash": "0x34d44e035b9fb9691cd4c167064bb4c93fe4e88c0e9093ad68cbe1d313c06964",
+      "blockNumber": 65620431,
+      "gasUsed": 47798,
+      "explorerUrl": "https://sepolia.basescan.org/tx/0x34d44e035b9fb9691cd4c167064bb4c93fe4e88c0e9093ad68cbe1d313c06964"
+    },
+    {
+      "step": 7,
+      "action": "Exempt StockTrancheEngine custody on NVDAc",
+      "category": "config",
+      "target": "0xa82E504DAd4A440Da618b2a78EEEd9D48c296b2f",
+      "txHash": "0x74ed25c7d0a1ea16023b149dd8170a5d42c0d61adc6d370c0fc407c2434c2510",
+      "blockNumber": 65620460,
+      "gasUsed": 47888,
+      "explorerUrl": "https://sepolia.basescan.org/tx/0x74ed25c7d0a1ea16023b149dd8170a5d42c0d61adc6d370c0fc407c2434c2510"
+    },
+    {
+      "step": 8,
+      "action": "Exempt StockTrancheEngine custody on SANc",
+      "category": "config",
+      "target": "0xbDc305Daa9995843E78C5b1204407C8f3e78B646",
+      "txHash": "0xda97fa754d9dd12ceb7782887ee87b13c37091476222141d00a833736449f5e4",
+      "blockNumber": 65620479,
+      "gasUsed": 47888,
+      "explorerUrl": "https://sepolia.basescan.org/tx/0xda97fa754d9dd12ceb7782887ee87b13c37091476222141d00a833736449f5e4"
+    },
+    {
+      "step": 9,
+      "action": "Attest Non-US Participants (SG & GB) on TranchePolicyRegistry",
+      "category": "compliance",
+      "target": "0x3c350fc59abe36fde8099c2a09eaf0d23c6ec8dd",
+      "txHash": "0x26b2c2e9ba5e831df7f8a7d6458152fc5cd8ba6b04e42e466a4105403bf1489b",
+      "blockNumber": 65620500,
+      "gasUsed": 123504,
+      "explorerUrl": "https://sepolia.basescan.org/tx/0x26b2c2e9ba5e831df7f8a7d6458152fc5cd8ba6b04e42e466a4105403bf1489b"
+    },
+    {
+      "step": 10,
+      "action": "Flag Restricted US Address on TranchePolicyRegistry (Non-US Gate Proof)",
+      "category": "compliance",
+      "target": "0x3c350fc59abe36fde8099c2a09eaf0d23c6ec8dd",
+      "txHash": "0x88697ed6a2b9c28d9a731beee8007711c85637136898a75ae55997c74a1368f2",
+      "blockNumber": 65620525,
+      "gasUsed": 49594,
+      "explorerUrl": "https://sepolia.basescan.org/tx/0x88697ed6a2b9c28d9a731beee8007711c85637136898a75ae55997c74a1368f2"
+    },
+    {
+      "step": 11,
+      "action": "Configure NVDAc Chainlink Mirror Feed on Oracle",
+      "category": "oracle",
+      "target": "0x8ce8f256ccc83ee9b114b26407f158db0f886f21",
+      "txHash": "0xb6d0ea5d2a7e9a27d67646c5237e1827617b1cfe827d3a776fea4063a35222f2",
+      "blockNumber": 65620586,
+      "gasUsed": 93419,
+      "explorerUrl": "https://sepolia.basescan.org/tx/0xb6d0ea5d2a7e9a27d67646c5237e1827617b1cfe827d3a776fea4063a35222f2"
+    },
+    {
+      "step": 12,
+      "action": "Configure SANc Reference NAV Feed on Oracle",
+      "category": "oracle",
+      "target": "0x8ce8f256ccc83ee9b114b26407f158db0f886f21",
+      "txHash": "0xd6e4373cd03b825cff6340c1bfe1119b06f86e5ca25a492108dc88010c216835",
+      "blockNumber": 65620610,
+      "gasUsed": 93179,
+      "explorerUrl": "https://sepolia.basescan.org/tx/0xd6e4373cd03b825cff6340c1bfe1119b06f86e5ca25a492108dc88010c216835"
+    },
+    {
+      "step": 13,
+      "action": "Sync Live Base Mainnet NVDAc NAV ($147.0341)",
+      "category": "oracle",
+      "target": "0x8ce8f256ccc83ee9b114b26407f158db0f886f21",
+      "txHash": "0xf65ef8056138d8c9d18385f924d088aed844b169a8084870558dba6d9417ce0c",
+      "blockNumber": 65620632,
+      "gasUsed": 95292,
+      "explorerUrl": "https://sepolia.basescan.org/tx/0xf65ef8056138d8c9d18385f924d088aed844b169a8084870558dba6d9417ce0c"
+    },
+    {
+      "step": 14,
+      "action": "Sync SANc Reference NAV ($10.0000)",
+      "category": "oracle",
+      "target": "0x8ce8f256ccc83ee9b114b26407f158db0f886f21",
+      "txHash": "0x2b2531c4f1fee96d2e7ff26c48d01871ae6048b2ca00cea89c80d9b97db6c137",
+      "blockNumber": 65620649,
+      "gasUsed": 95268,
+      "explorerUrl": "https://sepolia.basescan.org/tx/0x2b2531c4f1fee96d2e7ff26c48d01871ae6048b2ca00cea89c80d9b97db6c137"
+    },
+    {
+      "step": 15,
+      "action": "Mint 200.00 NVDAc B20 Testnet Collateral",
+      "category": "collateral",
+      "target": "0xa82E504DAd4A440Da618b2a78EEEd9D48c296b2f",
+      "txHash": "0xdc499d0a71d77f3092f8f0a6c025a7a718986c8d4695b635e6d2d09fa83aa0dc",
+      "blockNumber": 65620684,
+      "gasUsed": 82783,
+      "explorerUrl": "https://sepolia.basescan.org/tx/0xdc499d0a71d77f3092f8f0a6c025a7a718986c8d4695b635e6d2d09fa83aa0dc"
+    },
+    {
+      "step": 16,
+      "action": "Approve StockTrancheEngine for 200.00 NVDAc",
+      "category": "collateral",
+      "target": "0xa82E504DAd4A440Da618b2a78EEEd9D48c296b2f",
+      "txHash": "0x4bb3aca5caf1ec0203e4500faa84120cd67aa82e9aa2e16929b33049db39ba90",
+      "blockNumber": 65620724,
+      "gasUsed": 46150,
+      "explorerUrl": "https://sepolia.basescan.org/tx/0x4bb3aca5caf1ec0203e4500faa84120cd67aa82e9aa2e16929b33049db39ba90"
+    },
+    {
+      "step": 17,
+      "action": "Mint 1,000.00 SANc B20 Testnet Collateral",
+      "category": "collateral",
+      "target": "0xbDc305Daa9995843E78C5b1204407C8f3e78B646",
+      "txHash": "0x33d9b499ac03d09577fa41cb50bda62801c8e1e6eb40311dd61d5582c9964e83",
+      "blockNumber": 65620763,
+      "gasUsed": 82783,
+      "explorerUrl": "https://sepolia.basescan.org/tx/0x33d9b499ac03d09577fa41cb50bda62801c8e1e6eb40311dd61d5582c9964e83"
+    },
+    {
+      "step": 18,
+      "action": "Approve StockTrancheEngine for 1,000.00 SANc",
+      "category": "collateral",
+      "target": "0xbDc305Daa9995843E78C5b1204407C8f3e78B646",
+      "txHash": "0x9c8b5a4954af3c920246b7556befeb0c5342536b2358a2de7f06a830d8c3cf33",
+      "blockNumber": 65620785,
+      "gasUsed": 46150,
+      "explorerUrl": "https://sepolia.basescan.org/tx/0x9c8b5a4954af3c920246b7556befeb0c5342536b2358a2de7f06a830d8c3cf33"
+    },
+    {
+      "step": 19,
+      "action": "Open Epoch #1: NVDAc Senior/Junior Waterfall (+50 bps Senior Coupon)",
+      "category": "epoch1",
+      "target": "0x183482cdB908Bd6a08Fc4b52271d02FCbE7598E8",
+      "txHash": "0x846e2c6564c0f185bc437dc4afda35ea6ac6fbf175f8a520b4cec05da63021af",
+      "blockNumber": 65620802,
+      "gasUsed": 124515,
+      "explorerUrl": "https://sepolia.basescan.org/tx/0x846e2c6564c0f185bc437dc4afda35ea6ac6fbf175f8a520b4cec05da63021af"
+    },
+    {
+      "step": 20,
+      "action": "Epoch #1: Deposit 100.00 NVDAc into Senior Tranche (stSNR)",
+      "category": "epoch1",
+      "target": "0x183482cdB908Bd6a08Fc4b52271d02FCbE7598E8",
+      "txHash": "0x2cd49ba219e10135aaf9fc7957e11c22d74a78f026a1176972e548cd71a80049",
+      "blockNumber": 65620815,
+      "gasUsed": 124811,
+      "explorerUrl": "https://sepolia.basescan.org/tx/0x2cd49ba219e10135aaf9fc7957e11c22d74a78f026a1176972e548cd71a80049"
+    },
+    {
+      "step": 21,
+      "action": "Epoch #1: Deposit 100.00 NVDAc into Junior Tranche (stJNR)",
+      "category": "epoch1",
+      "target": "0x183482cdB908Bd6a08Fc4b52271d02FCbE7598E8",
+      "txHash": "0x4e435cfc8dc74ddbc012cb4e0249640a05ea114186007a9807426373e78594f8",
+      "blockNumber": 65620830,
+      "gasUsed": 97990,
+      "explorerUrl": "https://sepolia.basescan.org/tx/0x4e435cfc8dc74ddbc012cb4e0249640a05ea114186007a9807426373e78594f8"
+    },
+    {
+      "step": 22,
+      "action": "Epoch #1: Lock Start NAV & B20 Multiplier Snapshot",
+      "category": "epoch1",
+      "target": "0x183482cdB908Bd6a08Fc4b52271d02FCbE7598E8",
+      "txHash": "0x23521130b1e4596ff96496214944ebbd4660e4815881511ccb11c001c0b813b2",
+      "blockNumber": 65620842,
+      "gasUsed": 193433,
+      "explorerUrl": "https://sepolia.basescan.org/tx/0x23521130b1e4596ff96496214944ebbd4660e4815881511ccb11c001c0b813b2"
+    },
+    {
+      "step": 23,
+      "action": "Apply LIVE 2:1 Corporate-Action Split on NVDAc (Multiplier 1.000538x -> 2.001076x)",
+      "category": "corporate_action",
+      "target": "0xa82E504DAd4A440Da618b2a78EEEd9D48c296b2f",
+      "txHash": "0xc150353a2ee66d8ded0ffbc1e2ced68e44ccb4bedcc1a6874252322dbb479210",
+      "blockNumber": 65620855,
+      "gasUsed": 32004,
+      "explorerUrl": "https://sepolia.basescan.org/tx/0xc150353a2ee66d8ded0ffbc1e2ced68e44ccb4bedcc1a6874252322dbb479210"
+    },
+    {
+      "step": 24,
+      "action": "Update NVDAc Post-Split NAV ($73.51705 — Exact 2:1 Split)",
+      "category": "corporate_action",
+      "target": "0x8ce8f256ccc83ee9b114b26407f158db0f886f21",
+      "txHash": "0x2f20bdb81275349737b63531768467efc1a1097e7deca5624cdb6893e7f8107f",
+      "blockNumber": 65620867,
+      "gasUsed": 43992,
+      "explorerUrl": "https://sepolia.basescan.org/tx/0x2f20bdb81275349737b63531768467efc1a1097e7deca5624cdb6893e7f8107f"
+    },
+    {
+      "step": 25,
+      "action": "Update NVDAc Settlement NAV ($80.86875 = Post-Split +10% Rally)",
+      "category": "epoch1",
+      "target": "0x8ce8f256ccc83ee9b114b26407f158db0f886f21",
+      "txHash": "0x3da1559090aabd251474f64bd558d31a38ab36cbc63aac8482b07568d435d3f2",
+      "blockNumber": 65621195,
+      "gasUsed": 43992,
+      "explorerUrl": "https://sepolia.basescan.org/tx/0x3da1559090aabd251474f64bd558d31a38ab36cbc63aac8482b07568d435d3f2"
+    },
+    {
+      "step": 26,
+      "action": "Epoch #1: Settle NVDAc Waterfall on Multiplier-Normalized Economic Price",
+      "category": "epoch1",
+      "target": "0x183482cdB908Bd6a08Fc4b52271d02FCbE7598E8",
+      "txHash": "0xfa9cdcdcd4a23656c5ce45516647533564de7d9513fdf617421c48d32aeaa7b6",
+      "blockNumber": 65621227,
+      "gasUsed": 263791,
+      "explorerUrl": "https://sepolia.basescan.org/tx/0xfa9cdcdcd4a23656c5ce45516647533564de7d9513fdf617421c48d32aeaa7b6"
+    },
+    {
+      "step": 27,
+      "action": "Epoch #1: Claim Senior Tranche (stSNR) Exact Protected +50 bps Payout",
+      "category": "epoch1",
+      "target": "0x183482cdB908Bd6a08Fc4b52271d02FCbE7598E8",
+      "txHash": "0x281fd4b05e47b0e91b278d74b9a9d9af7a8c48f0c315040ccc941d3769faaa62",
+      "blockNumber": 65621249,
+      "gasUsed": 103602,
+      "explorerUrl": "https://sepolia.basescan.org/tx/0x281fd4b05e47b0e91b278d74b9a9d9af7a8c48f0c315040ccc941d3769faaa62"
+    },
+    {
+      "step": 28,
+      "action": "Epoch #1: Claim Junior Tranche (stJNR) Leveraged Residual Payout",
+      "category": "epoch1",
+      "target": "0x183482cdB908Bd6a08Fc4b52271d02FCbE7598E8",
+      "txHash": "0xd8e9a9d3c04aff05f0481885d2af7cf9925f45bb667aa2ed339f208fedaacec8",
+      "blockNumber": 65621267,
+      "gasUsed": 81757,
+      "explorerUrl": "https://sepolia.basescan.org/tx/0xd8e9a9d3c04aff05f0481885d2af7cf9925f45bb667aa2ed339f208fedaacec8"
+    },
+    {
+      "step": 29,
+      "action": "Open Epoch #2: SANc Buffered Collar Note (15% Downside Buffer / +12% Upside Cap, 30D)",
+      "category": "epoch2",
+      "target": "0x183482cdB908Bd6a08Fc4b52271d02FCbE7598E8",
+      "txHash": "0x4c6f21bff2b1be2a4639acd84dfc3ca51a5bba600810ac57657a0447d8c70587",
+      "blockNumber": 65621306,
+      "gasUsed": 107511,
+      "explorerUrl": "https://sepolia.basescan.org/tx/0x4c6f21bff2b1be2a4639acd84dfc3ca51a5bba600810ac57657a0447d8c70587"
+    },
+    {
+      "step": 30,
+      "action": "Epoch #2: Deposit 500.00 SANc into Senior Buffered Note",
+      "category": "epoch2",
+      "target": "0x183482cdB908Bd6a08Fc4b52271d02FCbE7598E8",
+      "txHash": "0xcfe27a00dc048a9899fb38f1b652d87f77b2caccb6d9cf1b2f08a195fff14c2f",
+      "blockNumber": 65621324,
+      "gasUsed": 124811,
+      "explorerUrl": "https://sepolia.basescan.org/tx/0xcfe27a00dc048a9899fb38f1b652d87f77b2caccb6d9cf1b2f08a195fff14c2f"
+    },
+    {
+      "step": 31,
+      "action": "Epoch #2: Deposit 500.00 SANc into Junior Collar Underwriter",
+      "category": "epoch2",
+      "target": "0x183482cdB908Bd6a08Fc4b52271d02FCbE7598E8",
+      "txHash": "0x98778b5d463c16858b98b992d1b7a6b0deaa50e2a33d82defc35734f42ad04a5",
+      "blockNumber": 65621341,
+      "gasUsed": 97990,
+      "explorerUrl": "https://sepolia.basescan.org/tx/0x98778b5d463c16858b98b992d1b7a6b0deaa50e2a33d82defc35734f42ad04a5"
+    },
+    {
+      "step": 32,
+      "action": "Epoch #2: Lock LIVE Active 30-Day SANc Buffered Collar Epoch",
+      "category": "epoch2",
+      "target": "0x183482cdB908Bd6a08Fc4b52271d02FCbE7598E8",
+      "txHash": "0xaf4ee24d50cd6c66fb9d3b55848c9bea68e4d3ba95d80069df7670ffcae3b5f8",
+      "blockNumber": 65621359,
+      "gasUsed": 193433,
+      "explorerUrl": "https://sepolia.basescan.org/tx/0xaf4ee24d50cd6c66fb9d3b55848c9bea68e4d3ba95d80069df7670ffcae3b5f8"
+    }
+  ]
+}

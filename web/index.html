@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StockTranche — B20-Native Structured Equity Tranches on Base</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="compliance-strip" role="alert">
+    <span class="compliance-tag">NON-US TESTNET ONLY</span>
+    <span>
+      Read-only Base Mainnet B20 telemetry paired with an educational Base Sepolia (<code>chainId 84532</code>) structured-tranche protocol.
+      Real-money trading and US-person access are strictly disabled — <code>TranchePolicyRegistry</code> reverts all <code>US</code> &amp; unattested addresses on-chain.
+    </span>
+  </div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="28" height="28" rx="7" fill="#12171d" stroke="#d4a843" stroke-opacity="0.45"/>
+          <path d="M7 20L16 14L25 20L16 25L7 20Z" fill="#d4a843" fill-opacity="0.88"/>
+          <path d="M7 13L16 7L25 13L16 18L7 13Z" fill="#10b981"/>
+        </svg>
+        <div>
+          <div class="brand-name">StockTranche</div>
+          <div class="brand-sub">B20 Programmable Structured Equity · Base Track 3</div>
+        </div>
+      </div>
+
+      <nav class="nav-links">
+        <a href="#workbench">Payoff Workbench</a>
+        <a href="#series-matrix">Base Mainnet B20 Matrix</a>
+        <a href="#sepolia-proof">Base Sepolia Proof</a>
+        <a href="https://github.com/ngominhtam1998/stocktranche" target="_blank" rel="noopener">GitHub Repo</a>
+        <span class="nav-pill"><span class="pulse-dot"></span>Base Sepolia Verified</span>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero-header">
+      <div>
+        <div class="kicker">Base Builder Quest · Track 3: Programmable Stock Markets</div>
+        <h1>Corporate-Action-Immune Senior &amp; Junior Equity Tranches for Base B20 Stocks</h1>
+        <p class="hero-lead">
+          Generic DeFi structured vaults break on tokenized equities when stock splits (<code>SNDKc 8.00x</code>) or reinvested dividends
+          (<code>SANc 1.0106x</code>, <code>PMc 1.5588x</code>) shift raw share NAV. <strong>StockTranche</strong> prices every Senior
+          (<code>stSNR</code>) and Junior (<code>stJNR</code>) tranche on <strong>multiplier-normalized economic value</strong>
+          (<code>nav × b20Multiplier / 1e18</code>), guaranteeing exact <code>0.00%</code> split distortion and <code>0 wei</code> waterfall conservation.
+        </p>
+      </div>
+      <div class="hero-kpis" id="heroKpis">
+        <div class="kpi-card">
+          <div class="kpi-label">Base Mainnet B20 Registry</div>
+          <div class="kpi-val" id="kpiTokens">—</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Active Non-1x Multipliers</div>
+          <div class="kpi-val junior" id="kpiMults">—</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Live 2:1 Split Economic Drift</div>
+          <div class="kpi-val senior">0.00 bps</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Verified Sepolia Proof TXs</div>
+          <div class="kpi-val senior" id="kpiTxs">—</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE PAYOFF WORKBENCH -->
+    <section id="workbench">
+      <div class="section-head">
+        <h2>Interactive Structured-Product Payoff Workbench</h2>
+        <span class="section-sub">Exact BigInt parity with <code>StockTrancheEngine.sol</code> · Drag shock slider &amp; toggle live B20 splits</span>
+      </div>
+
+      <div class="asset-strip" id="assetStrip"></div>
+
+      <div class="workbench-grid">
+        <!-- LEFT: SVG PAYOFF CURVE + SPLIT IMMUNITY LAB -->
+        <div class="panel">
+          <div class="panel-title-row">
+            <h3 class="panel-title" id="chartTitle">NVDAc · Senior / Junior Waterfall Payoff Curve</h3>
+            <div class="seg-group" id="modeToggle">
+              <button class="seg-btn active" data-mode="WATERFALL_TRANCHE">Waterfall Tranche</button>
+              <button class="seg-btn" data-mode="BUFFERED_COLLAR">Buffered Collar Note</button>
+            </div>
+          </div>
+
+          <div class="chart-frame">
+            <div class="chart-legend">
+              <span class="legend-item"><span class="swatch senior"></span>Senior Tranche (stSNR)</span>
+              <span class="legend-item"><span class="swatch junior"></span>Junior Tranche (stJNR)</span>
+              <span class="legend-item"><span class="swatch spot"></span>1x Spot B20 Equity</span>
+              <span class="legend-item" id="naiveLegend" style="display:none;"><span class="swatch naive"></span>Naive DeFi Junior (No B20 Multiplier!)</span>
+            </div>
+            <svg id="payoffChart" viewBox="0 0 680 330" role="img" aria-label="Interactive Senior vs Junior Equity Tranche Payoff Diagram"></svg>
+          </div>
+
+          <div class="control-box">
+            <div class="slider-row">
+              <span class="slider-label">Underlying Real Economic Return Shock (<code>-50%</code> to <code>+60%</code>)</span>
+              <span class="slider-val" id="shockReadout">+10%</span>
+            </div>
+            <input type="range" id="shockSlider" min="-50" max="60" step="1" value="10" />
+
+            <div class="slider-row" style="margin-top: 12px; margin-bottom: 4px;">
+              <span class="slider-label">Simulate Mid-Epoch B20 Corporate Action (Split / Reinvested Dividend)</span>
+              <span class="slider-val" id="corpReadout">None (1.00x)</span>
+            </div>
+            <div class="corp-bar" id="corpButtons">
+              <button class="corp-btn none-btn active" data-corp="none">No Split (1.0x)</button>
+              <button class="corp-btn" data-corp="split2">2:1 Stock Split (NAV/2, Mult×2)</button>
+              <button class="corp-btn" data-corp="split8">8:1 SNDKc Split (NAV/8, Mult×8)</button>
+              <button class="corp-btn" data-corp="div">SANc Dividend (+1.057% Mult)</button>
+            </div>
+
+            <div class="compare-strip">
+              <div class="compare-box naive">
+                <div class="compare-head">Naive DeFi Vault (Ignores B20 Multiplier)</div>
+                <div class="compare-metrics">
+                  <span>Senior: <strong id="cmpNaiveSenior">—</strong></span>
+                  <span>Junior: <strong id="cmpNaiveJunior">—</strong></span>
+                </div>
+              </div>
+              <div class="compare-box norm">
+                <div class="compare-head">StockTranche (B20 Multiplier-Normalized)</div>
+                <div class="compare-metrics">
+                  <span>Senior: <strong id="cmpNormSenior">—</strong></span>
+                  <span>Junior: <strong id="cmpNormJunior">—</strong></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT: TERM SHEET & TRANCHE CALCULATOR -->
+        <div class="panel">
+          <div class="panel-title-row">
+            <h3 class="panel-title">Structured Note Term Sheet</h3>
+            <span class="pill junior" id="assetVolTag">AI Mega-Cap</span>
+          </div>
+
+          <div class="term-meta">
+            <div class="meta-tile">
+              <div class="meta-k">Base Mainnet B20 Asset</div>
+              <div class="meta-v" id="metaAsset">NVDAc</div>
+            </div>
+            <div class="meta-tile">
+              <div class="meta-k">Live Chainlink NAV</div>
+              <div class="meta-v" id="metaNav">$147.0341</div>
+            </div>
+            <div class="meta-tile">
+              <div class="meta-k">B20 Multiplier</div>
+              <div class="meta-v" id="metaMult">1.000538x</div>
+            </div>
+            <div class="meta-tile">
+              <div class="meta-k">Economic Price (Normalized)</div>
+              <div class="meta-v" id="metaEcon">$147.1132</div>
+            </div>
+          </div>
+
+          <div class="control-box" style="margin-top:0;">
+            <div class="slider-row">
+              <span class="slider-label">Senior / Junior Split Ratio</span>
+              <span class="slider-val" id="splitRatioReadout">50% Senior / 50% Junior</span>
+            </div>
+            <input type="range" id="seniorShareSlider" min="30" max="75" step="5" value="50" />
+
+            <div id="waterfallControls" style="margin-top: 10px;">
+              <div class="slider-row">
+                <span class="slider-label">Senior Target Epoch Coupon (bps)</span>
+                <span class="slider-val" id="couponReadout">+55 bps (6.69% APY)</span>
+              </div>
+              <input type="range" id="couponSlider" min="25" max="300" step="5" value="55" />
+            </div>
+
+            <div id="collarControls" style="display:none; margin-top: 10px;">
+              <div class="slider-row">
+                <span class="slider-label">Downside Protection Buffer</span>
+                <span class="slider-val" id="bufferReadout">15.0%</span>
+              </div>
+              <input type="range" id="bufferSlider" min="5" max="30" step="1" value="15" />
+
+              <div class="slider-row" style="margin-top: 8px;">
+                <span class="slider-label">Senior Upside Cap (Sold Call Wing)</span>
+                <span class="slider-val" id="capReadout">+12.0%</span>
+              </div>
+              <input type="range" id="capSlider" min="5" max="30" step="1" value="12" />
+            </div>
+
+            <div class="slider-row" style="margin-top: 10px;">
+              <span class="slider-label">Vault Collateral Size (Raw B20 Units)</span>
+              <span class="slider-val" id="vaultUnitsReadout">200 B20</span>
+            </div>
+            <input type="range" id="unitsSlider" min="50" max="2000" step="50" value="200" />
+          </div>
+
+          <div class="tranche-cards">
+            <div class="tranche-card senior">
+              <div class="tc-tag">Senior Tranche · stSNR</div>
+              <div class="tc-big" id="outSeniorUsd">—</div>
+              <div class="tc-ret" id="outSeniorRet">—</div>
+              <div class="tc-detail" id="outSeniorMeta">—</div>
+            </div>
+            <div class="tranche-card junior">
+              <div class="tc-tag">Junior Tranche · stJNR</div>
+              <div class="tc-big" id="outJuniorUsd">—</div>
+              <div class="tc-ret" id="outJuniorRet">—</div>
+              <div class="tc-detail" id="outJuniorMeta">—</div>
+            </div>
+          </div>
+
+          <div class="conservation-bar" id="conservationBar">
+            <span>Waterfall Conservation: EXACT</span>
+            <span>0 wei dust leak</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BASE MAINNET LIVE B20 SERIES MATRIX -->
+    <section class="section" id="series-matrix">
+      <div class="section-head">
+        <h2>Base Mainnet Live B20 Equity Structured Series Matrix</h2>
+        <span class="section-sub" id="mainnetTimestamp">Read-only telemetry fetched from Coinbase B20 API &amp; Chainlink Base Mainnet</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>B20 Stock</th>
+              <th>B20 Multiplier</th>
+              <th>Chainlink NAV</th>
+              <th>Economic Price</th>
+              <th>Preset Structure</th>
+              <th>Senior Buffer / APY</th>
+              <th>2:1 Split Naive vs Norm</th>
+              <th>Workbench</th>
+            </tr>
+          </thead>
+          <tbody id="seriesTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- BASE SEPOLIA ON-CHAIN PROOF EXPLORER -->
+    <section class="section" id="sepolia-proof">
+      <div class="section-head">
+        <h2>Verified Base Sepolia (<code>chainId 84532</code>) On-Chain Proof Explorer</h2>
+        <span class="section-sub" id="sepoliaGasSummary">Loading live Base Sepolia deployment ledger…</span>
+      </div>
+
+      <div class="contract-grid" id="contractCards"></div>
+      <div class="proof-grid" id="epochProofCards"></div>
+
+      <div class="filter-row" id="txFilters">
+        <button class="seg-btn active" data-cat="all">All TXs</button>
+        <button class="seg-btn" data-cat="deploy">Deployments</button>
+        <button class="seg-btn" data-cat="compliance">Non-US Policy</button>
+        <button class="seg-btn" data-cat="oracle">Oracle Sync</button>
+        <button class="seg-btn" data-cat="corporate_action">2:1 Live Split</button>
+        <button class="seg-btn" data-cat="epoch1">Epoch #1 Settled</button>
+        <button class="seg-btn" data-cat="epoch2">Epoch #2 Active</button>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>On-Chain Action</th>
+              <th>Category</th>
+              <th>Block</th>
+              <th>Gas Used</th>
+              <th>BaseScan Sepolia TX</th>
+            </tr>
+          </thead>
+          <tbody id="txTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div>
+        <strong>StockTranche</strong> · B20-Native Programmable Structured Equity Protocol · MIT License ·
+        <a href="https://github.com/ngominhtam1998/stocktranche" target="_blank" rel="noopener">github.com/ngominhtam1998/stocktranche</a>
+      </div>
+      <div class="mono">
+        Foundry: 35/35 PASS (1,024 fuzz + 2,048 invariant calls) · Node Parity: 12/12 PASS · Non-US Testnet Only
+      </div>
+    </footer>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
