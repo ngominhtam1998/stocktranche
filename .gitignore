@@ -11,5 +11,9 @@ contracts/out/
 contracts/cache/
 contracts/broadcast/
 node_modules/
+demo_video/build/
+demo_video/*.mp4
+demo_video/qa/preview_*.png
+demo_video/qa/preview_sheet.jpg
 .DS_Store
 Thumbs.db

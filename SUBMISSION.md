@@ -5,6 +5,9 @@
 - **Track:** Track 3 — **Programmable Stock Markets** (`$20,000` Base USDC pool + Partner pools)
 - **One-Line Tagline:** Corporate-action-immune Senior/Junior equity tranches and buffered collar notes built natively for Coinbase's B20 tokenized stock standard on Base.
 - **Live Interactive App (GitHub Pages):** https://ngominhtam1998.github.io/stocktranche/
+- **90-Second 1080p Broadcast Demo Video (`1920x1080 @ 30fps`, `94.03s`, `36.74 MiB`, `-14.0 LUFS`):**
+  - **Direct MP4 (GitHub Release `v1.0.0`):** https://github.com/ngominhtam1998/stocktranche/releases/download/v1.0.0/stocktranche_demo_90s.mp4
+  - **GitHub Release Page:** https://github.com/ngominhtam1998/stocktranche/releases/tag/v1.0.0
 - **Public GitHub Repository:** https://github.com/ngominhtam1998/stocktranche
 - **Base Sepolia Deployment Ledger:** https://github.com/ngominhtam1998/stocktranche/blob/main/DEPLOYMENTS.md
 - **Network Architecture:** Read-only Base Mainnet (`8453`) B20 & Chainlink NAV telemetry + Live Base Sepolia (`84532`) testnet structured-tranche protocol (32 confirmed transactions, strictly `$0` mainnet trading, on-chain non-US PolicyRegistry gating).
@@ -60,20 +63,16 @@ StockTranche is strictly a read-only Base Mainnet telemetry workbench paired wit
 
 ---
 
-## 90-Second Demo Video Script
+## 90-Second Broadcast Demo Video (Published & Gate-3 QA Verified)
 
-- **0:00–0:15 — The Hook (Why DeFi Structured Products Break on B20 Stocks):**
-  - Open https://ngominhtam1998.github.io/stocktranche/.
-  - Point to the live Base Mainnet B20 stats (`100` B20 tokens, `14` Chainlink NAV feeds, `8` active non-1.0x multipliers including `SNDKc` at `8.00x` and `SANc` at `1.0106x`).
-  - *"If you drop Coinbase's B20 tokenized stocks into a generic DeFi tranche or covered-call vault, a routine stock split drops raw Chainlink NAV by 50% to 87.5% — falsely wiping out Junior investors."*
-- **0:15–0:40 — Interactive Payoff Workbench & Corporate-Action Split Stress Test:**
-  - Select `NVDAc`, drag the Underlying Return Shock slider from `-40%` (show Sovereign Emerald `stSNR` flat & 100% protected while Bullion Gold `stJNR` absorbs first-loss) to `+30%` (show `stJNR` capturing nearly 2x leveraged equity upside).
-  - Click **`2:1 Stock Split`** and **`8:1 SNDKc Split`** toggle: point to the coral dashed Naive DeFi line crashing Junior to `-100%` (`$0.00`), while StockTranche's B20-normalized Senior and Junior curves stay completely unchanged (`0.00%` distortion) with `0 wei` waterfall conservation.
-  - Switch mode to **`Buffered Collar Note`** on `TSLAc` / `SANc` to show the `15%` downside shield + `+12%` sold call wing!
-- **0:40–1:10 — Live Base Sepolia (`84532`) On-Chain Proof Explorer:**
-  - Scroll to the **Verified Base Sepolia On-Chain Proof Explorer** (`32` confirmed TXs).
-  - Highlight the 5 deployed contracts, the verified on-chain `US` address revert on `TranchePolicyRegistry`, and click a BaseScan Sepolia TX link (`Epoch #1` live `2:1` split + settlement + `claimSenior`/`claimJunior` proving exact `+0.50%` Senior / `+19.50%` Junior payouts and `200.000000 NVDAc` conservation).
-  - Show **Epoch #2 (`SANc-BufferedCollar-30D-Live`)** currently `ACTIVE` on Base Sepolia for judges to inspect directly.
-- **1:10–1:30 — Engineering Rigor & Close:**
-  - Briefly show terminal running `forge test --root contracts -vv` (`35/35` PASS including `1,024` fuzz runs and `2,048` invariant calls) and `node --test engine/tranche.test.mjs` (`12/12` PASS).
-  - *"StockTranche brings corporate-action-immune structured equity markets natively to Base's B20 standard. Non-US testnet only, MIT licensed, live now."*
+- **Direct MP4 Download (GitHub Release `v1.0.0`):** https://github.com/ngominhtam1998/stocktranche/releases/download/v1.0.0/stocktranche_demo_90s.mp4
+- **Release Page:** https://github.com/ngominhtam1998/stocktranche/releases/tag/v1.0.0
+- **Broadcast Specs:** `1920x1080 @ 30fps` (`H.264 High / yuv420p bt709`), `AAC 48kHz stereo` (`192 kbps`), `94.03s` duration, `36.74 MiB` (`< 40 MB` X native ready), `0.0000s` A/V sync delta, `-14.0 LUFS` integrated loudness, `-1.4 dBFS` true peak.
+- **Reproducible Generator:** [`demo_video/build_demo_video.py`](demo_video/build_demo_video.py) (`$0.00` local headless Chrome CDP + FREE Microsoft Edge TTS `en-US-BrianMultilingualNeural` + 2-pass linear FFmpeg `loudnorm`).
+
+### Chapter Breakdown (94s)
+- **0:00–0:17 — `01 · B20 Split Crisis`:** Live Base Mainnet B20 multipliers (`SNDKc 8.00x`, `PMc 1.56x`, `SANc 1.0106x`) + live `ngominhtam1998.github.io/stocktranche/` hero, KPIs & 13-asset selector.
+- **0:17–0:48 — `02 · Payoff Workbench`:** Interactive `NVDAc 2:1` & `SNDKc 8:1` split-invariance stress tests (coral dashed Naive DeFi crushing Junior to `$0.00 / -100%` vs StockTranche preserving exact `$14,784.88` Senior & `$14,637.76` Junior at `0.00 bps` drift & `0 wei` leak) + `SANc (1.0106x)` Buffered Collar Note (`15%` downside shield / `+12%` sold call cap).
+- **0:48–1:07 — `03 · Live On-Chain Proofs`:** Base Mainnet B20 Structured Series Matrix (`100` B20 tokens, `14` Chainlink NAV feeds, `8` active multipliers) + Base Sepolia (`84532`) Proof Explorer (`5` deployed contracts, `32` confirmed TXs, Epoch #1 settled `200.000000 NVDAc` exact conservation, Epoch #2 `SANc-BufferedCollar-30D-Live` active).
+- **1:07–1:22 — `04 · Compliance & Audits`:** On-chain `TranchePolicyRegistry` `UsJurisdictionBlocked()` revert + BaseScan Sepolia TX ledger + `35/35` Foundry (`3,072` fuzz & invariant calls, `0` reverts) and `12/12` Node BigInt parity test verification.
+- **1:22–1:34 — `05 · Live Links`:** Live workbench URL, MIT GitHub repo, Base Sepolia Engine address, and Non-US testnet compliance disclosure.
