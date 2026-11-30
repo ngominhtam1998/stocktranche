@@ -250,10 +250,12 @@ function renderSvgChart(asset) {
 
   const lblAnchor = state.shockPct > 35 ? "end" : "start";
   const lblDx = state.shockPct > 35 ? -10 : 10;
-  const sep = Math.abs(cyS - cyJ) < 16 ? (cyS < cyJ ? -9 : 11) : 0;
+  const overlap = Math.abs(cyS - cyJ) < 20;
+  const yLblS = overlap ? Math.min(cyS, cyJ) - 10 : cyS - 8;
+  const yLblJ = overlap ? Math.max(cyS, cyJ) + 18 : cyJ + 14;
 
-  html += `<text x="${cx + lblDx}" y="${cyS - 6 + sep}" text-anchor="${lblAnchor}" fill="#34d399" font-family="IBM Plex Mono" font-size="11.5" font-weight="600">stSNR ${fmtPct(cur.normalized.sRetPct)}</text>`;
-  html += `<text x="${cx + lblDx}" y="${cyJ + 14 - sep}" text-anchor="${lblAnchor}" fill="#f5c451" font-family="IBM Plex Mono" font-size="11.5" font-weight="600">stJNR ${fmtPct(cur.normalized.jRetPct)}</text>`;
+  html += `<text x="${cx + lblDx}" y="${yLblS}" text-anchor="${lblAnchor}" fill="#34d399" font-family="IBM Plex Mono" font-size="11.5" font-weight="600">stSNR ${fmtPct(cur.normalized.sRetPct)}</text>`;
+  html += `<text x="${cx + lblDx}" y="${yLblJ}" text-anchor="${lblAnchor}" fill="#f5c451" font-family="IBM Plex Mono" font-size="11.5" font-weight="600">stJNR ${fmtPct(cur.normalized.jRetPct)}</text>`;
 
   svg.innerHTML = html;
 }
