@@ -21,7 +21,12 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
 const OUT_FILE = path.join(ROOT, "web", "data", "mainnet_market.json");
 
-const BASE_MAINNET_RPC = "https://mainnet.base.org";
+const BASE_MAINNET_RPCS = [
+  "https://base-rpc.publicnode.com",
+  "https://mainnet.base.org",
+  "https://1rpc.io/base",
+];
+const BASE_MAINNET_RPC = BASE_MAINNET_RPCS[0];
 const COINBASE_TOKENS_URL = "https://api.coinbase.com/v1/tokenized-stocks";
 const COINBASE_FEEDS_URL = "https://api.coinbase.com/v1/tokenized-stocks/nav-feeds";
 
@@ -59,20 +64,45 @@ const SERIES_PRESETS = {
 };
 
 async function ethCall(to, data) {
-  const res = await fetch(BASE_MAINNET_RPC, {
-    method: "POST",
-    headers: { "content-type": "application/json" },
-    body: JSON.stringify({
-      jsonrpc: "2.0",
-      id: 1,
-      method: "eth_call",
-      params: [{ to, data }, "latest"],
-    }),
-  });
-  if (!res.ok) throw new Error(`RPC HTTP ${res.status}`);
-  const json = await res.json();
-  if (json.error) throw new Error(`RPC error: ${json.error.message}`);
-  return json.result;
+  let lastErr = null;
+  for (const rpc of BASE_MAINNET_RPCS) {
+    try {
+      const res = await fetch(rpc, {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({
+          jsonrpc: "2.0",
+          id: 1,
+          method: "eth_call",
+          params: [{ to, data }, "latest"],
+        }),
+      });
+      if (!res.ok) throw new Error(`RPC ${rpc} HTTP ${res.status}`);
+      const json = await res.json();
+      if (json.error) throw new Error(`RPC error: ${json.error.message}`);
+      if (json.result && json.result !== "0x") return json.result;
+    } catch (err) {
+      lastErr = err;
+    }
+  }
+  throw lastErr || new Error("All Base Mainnet RPCs failed");
+}
+
+async function fetchAllCoinbaseTokens() {
+  const tokens = [];
+  let pageToken = "";
+  for (let page = 0; page < 15; page++) {
+    const url = pageToken
+      ? `${COINBASE_TOKENS_URL}?page_token=${encodeURIComponent(pageToken)}`
+      : COINBASE_TOKENS_URL;
+    const res = await fetch(url);
+    if (!res.ok) throw new Error(`Coinbase stocks API HTTP ${res.status}`);
+    const data = await res.json();
+    if (Array.isArray(data.tokens)) tokens.push(...data.tokens);
+    if (!data.next_page_token) break;
+    pageToken = data.next_page_token;
+  }
+  return tokens;
 }
 
 async function readChainlinkFeed(feedAddress) {
@@ -89,12 +119,11 @@ async function readChainlinkFeed(feedAddress) {
 }
 
 export async function fetchAndBuildMarketSnapshot() {
-  const [tokensRes, feedsRes] = await Promise.all([
-    fetch(COINBASE_TOKENS_URL).then((r) => r.json()),
+  const [tokens, feedsRes] = await Promise.all([
+    fetchAllCoinbaseTokens(),
     fetch(COINBASE_FEEDS_URL).then((r) => r.json()),
   ]);
 
-  const tokens = tokensRes.tokens || [];
   const navFeeds = feedsRes.nav_feeds || [];
   const feedByToken = new Map(navFeeds.map((f) => [f.contract_address.toLowerCase(), f.nav_feed_address]));
   const tokenBySymbol = new Map(tokens.map((t) => [t.symbol, t]));

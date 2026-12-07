@@ -250,9 +250,24 @@ function renderSvgChart(asset) {
 
   const lblAnchor = state.shockPct > 35 ? "end" : "start";
   const lblDx = state.shockPct > 35 ? -10 : 10;
-  const overlap = Math.abs(cyS - cyJ) < 20;
-  const yLblS = overlap ? Math.min(cyS, cyJ) - 10 : cyS - 8;
-  const yLblJ = overlap ? Math.max(cyS, cyJ) + 18 : cyJ + 14;
+  const clampY = (y) => Math.max(pad.t + 12, Math.min(H - pad.b - 6, y));
+  let yLblS, yLblJ;
+  if (cyJ <= cyS) {
+    // Junior dot is visually above (or equal to) Senior dot
+    yLblJ = clampY(cyJ - 10);
+    yLblS = clampY(Math.max(cyS + 15, yLblJ + 16));
+  } else {
+    // Senior dot is visually above Junior dot
+    yLblS = clampY(cyS - 10);
+    yLblJ = clampY(Math.max(cyJ + 15, yLblS + 16));
+  }
+  if (Math.abs(yLblS - yLblJ) < 16) {
+    if (yLblJ <= yLblS) {
+      yLblJ = Math.max(pad.t + 12, yLblS - 16);
+    } else {
+      yLblS = Math.max(pad.t + 12, yLblJ - 16);
+    }
+  }
 
   html += `<text x="${cx + lblDx}" y="${yLblS}" text-anchor="${lblAnchor}" fill="#34d399" font-family="IBM Plex Mono" font-size="11.5" font-weight="600">stSNR ${fmtPct(cur.normalized.sRetPct)}</text>`;
   html += `<text x="${cx + lblDx}" y="${yLblJ}" text-anchor="${lblAnchor}" fill="#f5c451" font-family="IBM Plex Mono" font-size="11.5" font-weight="600">stJNR ${fmtPct(cur.normalized.jRetPct)}</text>`;

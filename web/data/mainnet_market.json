@@ -1,15 +1,15 @@
 {
-  "fetchedAt": "2026-11-30T13:29:28.229Z",
+  "fetchedAt": "2026-12-07T15:49:10.064Z",
   "network": "Base Mainnet (Read-Only Telemetry, chainId 8453)",
   "sources": {
     "coinbaseRegistry": "https://api.coinbase.com/v1/tokenized-stocks",
     "coinbaseNavFeeds": "https://api.coinbase.com/v1/tokenized-stocks/nav-feeds",
-    "rpc": "https://mainnet.base.org"
+    "rpc": "https://base-rpc.publicnode.com"
   },
   "registryStats": {
-    "totalB20Tokens": 100,
+    "totalB20Tokens": 478,
     "totalChainlinkNavFeeds": 14,
-    "activeCorporateActionMultipliers": 8,
+    "activeCorporateActionMultipliers": 13,
     "maxMultiplierSymbol": "SNDKc",
     "maxMultiplierValue": 8
   },
@@ -29,6 +29,13 @@
       "hasChainlinkNavFeed": false
     },
     {
+      "symbol": "INFYc",
+      "name": "Infosys Limited",
+      "contractAddress": "0xb200000000000000000000F6b0417af5F52341FC",
+      "multiplier": 1.0216429909252833,
+      "hasChainlinkNavFeed": false
+    },
+    {
       "symbol": "SANc",
       "name": "Banco Santander, S.A.",
       "contractAddress": "0xB20000000000000000000017BB66E9301E913A99",
@@ -43,10 +50,24 @@
       "hasChainlinkNavFeed": false
     },
     {
+      "symbol": "CAKEc",
+      "name": "Cheesecake Factory Inc",
+      "contractAddress": "0xb200000000000000000000f215E4C890CFb7176B",
+      "multiplier": 1.001716356027849,
+      "hasChainlinkNavFeed": false
+    },
+    {
       "symbol": "NVDAc",
       "name": "NVIDIA Corporation",
       "contractAddress": "0xb20000000000000000000078ee7ce2fE4908108C",
       "multiplier": 1.0005379395763694,
+      "hasChainlinkNavFeed": true
+    },
+    {
+      "symbol": "AAPLc",
+      "name": "Apple Inc.",
+      "contractAddress": "0xb200000000000000000000C2e324d24d7eEcd1fb",
+      "multiplier": 1.0005003893019802,
       "hasChainlinkNavFeed": true
     },
     {
@@ -64,10 +85,24 @@
       "hasChainlinkNavFeed": true
     },
     {
+      "symbol": "MUc",
+      "name": "Micron Technology Inc.",
+      "contractAddress": "0xb200000000000000000000Fd2f87532B90095211",
+      "multiplier": 1.0001006811764792,
+      "hasChainlinkNavFeed": false
+    },
+    {
       "symbol": "ORCLc",
       "name": "Oracle Corporation",
       "contractAddress": "0xb200000000000000000000347AFbA223D7B6b63C",
       "multiplier": 1.0000399883233386,
+      "hasChainlinkNavFeed": false
+    },
+    {
+      "symbol": "MRVLc",
+      "name": "Marvell Technology, Inc.",
+      "contractAddress": "0xB200000000000000000000eC3c4c7395Cc609813",
+      "multiplier": 1.0000018650482796,
       "hasChainlinkNavFeed": false
     }
   ],
@@ -77,16 +112,16 @@
       "name": "NVIDIA Corporation",
       "isin": "US67066G1040",
       "decimals": 8,
-      "totalSupply": 73235.70426362,
+      "totalSupply": 81947.0181029,
       "iconUrl": "https://metadata.coinbase.com/equity_icons/1fee9b7a44e800d438dd9d96c3283e05784c925c2c871a48ff735950740b551a.png",
       "contractAddress": "0xb20000000000000000000078ee7ce2fE4908108C",
       "multiplier": 1.0005379395763694,
       "navFeedAddress": "0x04689a41629776563E6822F76f2e57D148d28513",
       "navSource": "Chainlink Base Mainnet",
-      "navUsd": 147.0341,
-      "economicPriceUsd": 147.1131,
-      "navUpdatedAt": "2026-11-30T13:08:08.000Z",
-      "chainlinkRoundId": "36893488147419105230",
+      "navUsd": 131.0104,
+      "economicPriceUsd": 131.0809,
+      "navUpdatedAt": "2026-12-07T15:35:51.000Z",
+      "chainlinkRoundId": "36893488147419105502",
       "preset": {
         "mode": "WATERFALL_TRANCHE",
         "seniorCouponBps": 55,
@@ -103,73 +138,73 @@
           "shockPct": -50,
           "seniorReturnPct": -9.09,
           "juniorReturnPct": -100,
-          "seniorPayoutUsd": 73556.57417,
+          "seniorPayoutUsd": 65540.45674,
           "juniorPayoutUsd": 0,
-          "totalVaultUsd": 73556.57417
+          "totalVaultUsd": 65540.45674
         },
         {
           "shockPct": -35,
           "seniorReturnPct": 0.55,
           "juniorReturnPct": -78.45,
-          "seniorPayoutUsd": 81357.24886072,
-          "juniorPayoutUsd": 14266.29755928,
-          "totalVaultUsd": 95623.54642
+          "seniorPayoutUsd": 72491.0221828,
+          "juniorPayoutUsd": 12711.5715772,
+          "totalVaultUsd": 85202.59376
         },
         {
           "shockPct": -20,
           "seniorReturnPct": 0.55,
           "juniorReturnPct": -45.12,
-          "seniorPayoutUsd": 81357.24886072,
-          "juniorPayoutUsd": 36333.26980928,
-          "totalVaultUsd": 117690.51867
+          "seniorPayoutUsd": 72491.0221828,
+          "juniorPayoutUsd": 32373.7086072,
+          "totalVaultUsd": 104864.73079
         },
         {
           "shockPct": -10,
           "seniorReturnPct": 0.55,
           "juniorReturnPct": -22.89,
-          "seniorPayoutUsd": 81357.24886072,
-          "juniorPayoutUsd": 51044.58463928,
-          "totalVaultUsd": 132401.8335
+          "seniorPayoutUsd": 72491.0221828,
+          "juniorPayoutUsd": 45481.7999572,
+          "totalVaultUsd": 117972.82214
         },
         {
           "shockPct": 0,
           "seniorReturnPct": 0.55,
           "juniorReturnPct": -0.67,
-          "seniorPayoutUsd": 81357.24886072,
-          "juniorPayoutUsd": 65755.89947928,
-          "totalVaultUsd": 147113.14834
+          "seniorPayoutUsd": 72491.0221828,
+          "juniorPayoutUsd": 58589.8913072,
+          "totalVaultUsd": 131080.91349
         },
         {
           "shockPct": 10,
           "seniorReturnPct": 0.55,
           "juniorReturnPct": 21.55,
-          "seniorPayoutUsd": 81357.24886072,
-          "juniorPayoutUsd": 80467.21430928,
-          "totalVaultUsd": 161824.46317
+          "seniorPayoutUsd": 72491.0221828,
+          "juniorPayoutUsd": 71697.9826472,
+          "totalVaultUsd": 144189.00483
         },
         {
           "shockPct": 25,
           "seniorReturnPct": 0.55,
           "juniorReturnPct": 54.88,
-          "seniorPayoutUsd": 81357.24886072,
-          "juniorPayoutUsd": 102534.18655928,
-          "totalVaultUsd": 183891.43542
+          "seniorPayoutUsd": 72491.0221828,
+          "juniorPayoutUsd": 91360.1196772,
+          "totalVaultUsd": 163851.14186
         },
         {
           "shockPct": 40,
           "seniorReturnPct": 0.55,
           "juniorReturnPct": 88.22,
-          "seniorPayoutUsd": 81357.24886072,
-          "juniorPayoutUsd": 124601.15880928,
-          "totalVaultUsd": 205958.40767
+          "seniorPayoutUsd": 72491.0221828,
+          "juniorPayoutUsd": 111022.2566972,
+          "totalVaultUsd": 183513.27888
         },
         {
           "shockPct": 60,
           "seniorReturnPct": 0.55,
           "juniorReturnPct": 132.66,
-          "seniorPayoutUsd": 81357.24886072,
-          "juniorPayoutUsd": 154023.78847928,
-          "totalVaultUsd": 235381.03734
+          "seniorPayoutUsd": 72491.0221828,
+          "juniorPayoutUsd": 137238.4393972,
+          "totalVaultUsd": 209729.46158
         }
       ],
       "split2To1Proof": {
@@ -184,16 +219,16 @@
       "name": "Sandisk Corporation",
       "isin": "US80004C2008",
       "decimals": 8,
-      "totalSupply": 2999.28853669,
+      "totalSupply": 2562.03853669,
       "iconUrl": "https://metadata.coinbase.com/equity_icons/495de6bc9902690826d533b9506494890f59d611d10f04231c00936f659bb0cb.png",
       "contractAddress": "0xb200000000000000000000397293Cb8cda9a10c5",
       "multiplier": 8,
       "navFeedAddress": "0x388b0dC46C0Fb05A74BeE0994fa5b02c6Fcca2eA",
       "navSource": "Chainlink Base Mainnet",
-      "navUsd": 729.84,
-      "economicPriceUsd": 5838.72,
-      "navUpdatedAt": "2026-11-30T13:21:32.000Z",
-      "chainlinkRoundId": "36893488147419109220",
+      "navUsd": 733.24,
+      "economicPriceUsd": 5865.92,
+      "navUpdatedAt": "2026-12-07T15:48:50.000Z",
+      "chainlinkRoundId": "36893488147419109998",
       "preset": {
         "mode": "WATERFALL_TRANCHE",
         "seniorCouponBps": 65,
@@ -210,73 +245,73 @@
           "shockPct": -50,
           "seniorReturnPct": 0,
           "juniorReturnPct": -100,
-          "seniorPayoutUsd": 2919360,
+          "seniorPayoutUsd": 2932960,
           "juniorPayoutUsd": 0,
-          "totalVaultUsd": 2919360
+          "totalVaultUsd": 2932960
         },
         {
           "shockPct": -35,
           "seniorReturnPct": 0.65,
           "juniorReturnPct": -70.65,
-          "seniorPayoutUsd": 2938335.84,
-          "juniorPayoutUsd": 856832.16,
-          "totalVaultUsd": 3795168
+          "seniorPayoutUsd": 2952024.24,
+          "juniorPayoutUsd": 860823.76,
+          "totalVaultUsd": 3812848
         },
         {
           "shockPct": -20,
           "seniorReturnPct": 0.65,
           "juniorReturnPct": -40.65,
-          "seniorPayoutUsd": 2938335.84,
-          "juniorPayoutUsd": 1732640.16,
-          "totalVaultUsd": 4670976
+          "seniorPayoutUsd": 2952024.24,
+          "juniorPayoutUsd": 1740711.76,
+          "totalVaultUsd": 4692736
         },
         {
           "shockPct": -10,
           "seniorReturnPct": 0.65,
           "juniorReturnPct": -20.65,
-          "seniorPayoutUsd": 2938335.84,
-          "juniorPayoutUsd": 2316512.16,
-          "totalVaultUsd": 5254848
+          "seniorPayoutUsd": 2952024.24,
+          "juniorPayoutUsd": 2327303.76,
+          "totalVaultUsd": 5279328
         },
         {
           "shockPct": 0,
           "seniorReturnPct": 0.65,
           "juniorReturnPct": -0.65,
-          "seniorPayoutUsd": 2938335.84,
-          "juniorPayoutUsd": 2900384.16,
-          "totalVaultUsd": 5838720
+          "seniorPayoutUsd": 2952024.24,
+          "juniorPayoutUsd": 2913895.76,
+          "totalVaultUsd": 5865920
         },
         {
           "shockPct": 10,
           "seniorReturnPct": 0.65,
           "juniorReturnPct": 19.35,
-          "seniorPayoutUsd": 2938335.84,
-          "juniorPayoutUsd": 3484256.16,
-          "totalVaultUsd": 6422592
+          "seniorPayoutUsd": 2952024.24,
+          "juniorPayoutUsd": 3500487.76,
+          "totalVaultUsd": 6452512
         },
         {
           "shockPct": 25,
           "seniorReturnPct": 0.65,
           "juniorReturnPct": 49.35,
-          "seniorPayoutUsd": 2938335.84,
-          "juniorPayoutUsd": 4360064.16,
-          "totalVaultUsd": 7298400
+          "seniorPayoutUsd": 2952024.24,
+          "juniorPayoutUsd": 4380375.76,
+          "totalVaultUsd": 7332400
         },
         {
           "shockPct": 40,
           "seniorReturnPct": 0.65,
           "juniorReturnPct": 79.35,
-          "seniorPayoutUsd": 2938335.84,
-          "juniorPayoutUsd": 5235872.16,
-          "totalVaultUsd": 8174208
+          "seniorPayoutUsd": 2952024.24,
+          "juniorPayoutUsd": 5260263.76,
+          "totalVaultUsd": 8212288
         },
         {
           "shockPct": 60,
           "seniorReturnPct": 0.65,
           "juniorReturnPct": 119.35,
-          "seniorPayoutUsd": 2938335.84,
-          "juniorPayoutUsd": 6403616.16,
-          "totalVaultUsd": 9341952
+          "seniorPayoutUsd": 2952024.24,
+          "juniorPayoutUsd": 6433447.76,
+          "totalVaultUsd": 9385472
         }
       ],
       "split2To1Proof": {
@@ -291,16 +326,16 @@
       "name": "Tesla Inc.",
       "isin": "US88160R1014",
       "decimals": 8,
-      "totalSupply": 6328.40192677,
+      "totalSupply": 6385.29066844,
       "iconUrl": "https://metadata.coinbase.com/equity_icons/a3b67028295d0e9fa3182c867b8a9afed5ebcbd8c012de3a46e160ae5e490980.png",
       "contractAddress": "0xb2000000000000000000001e800a7f5189430cD0",
       "multiplier": 1,
       "navFeedAddress": "0xFaf869185383a24F8cb00e27BdA6b63B9905DCb4",
       "navSource": "Chainlink Base Mainnet",
-      "navUsd": 415.495,
-      "economicPriceUsd": 415.495,
-      "navUpdatedAt": "2026-11-30T13:18:56.000Z",
-      "chainlinkRoundId": "36893488147419104964",
+      "navUsd": 368.87,
+      "economicPriceUsd": 368.87,
+      "navUpdatedAt": "2026-12-07T15:37:40.000Z",
+      "chainlinkRoundId": "36893488147419105119",
       "preset": {
         "mode": "BUFFERED_COLLAR",
         "seniorCouponBps": 75,
@@ -317,73 +352,73 @@
           "shockPct": -50,
           "seniorReturnPct": -30,
           "juniorReturnPct": -70,
-          "seniorPayoutUsd": 145423.25,
-          "juniorPayoutUsd": 62324.25,
-          "totalVaultUsd": 207747.5
+          "seniorPayoutUsd": 129104.5,
+          "juniorPayoutUsd": 55330.5,
+          "totalVaultUsd": 184435
         },
         {
           "shockPct": -35,
           "seniorReturnPct": -15,
           "juniorReturnPct": -55,
-          "seniorPayoutUsd": 176585.375,
-          "juniorPayoutUsd": 93486.375,
-          "totalVaultUsd": 270071.75
+          "seniorPayoutUsd": 156769.75,
+          "juniorPayoutUsd": 82995.75,
+          "totalVaultUsd": 239765.5
         },
         {
           "shockPct": -20,
           "seniorReturnPct": 0,
           "juniorReturnPct": -40,
-          "seniorPayoutUsd": 207747.5,
-          "juniorPayoutUsd": 124648.5,
-          "totalVaultUsd": 332396
+          "seniorPayoutUsd": 184435,
+          "juniorPayoutUsd": 110661,
+          "totalVaultUsd": 295096
         },
         {
           "shockPct": -10,
           "seniorReturnPct": 0,
           "juniorReturnPct": -20,
-          "seniorPayoutUsd": 207747.5,
-          "juniorPayoutUsd": 166198,
-          "totalVaultUsd": 373945.5
+          "seniorPayoutUsd": 184435,
+          "juniorPayoutUsd": 147548,
+          "totalVaultUsd": 331983
         },
         {
           "shockPct": 0,
           "seniorReturnPct": 0,
           "juniorReturnPct": 0,
-          "seniorPayoutUsd": 207747.5,
-          "juniorPayoutUsd": 207747.5,
-          "totalVaultUsd": 415495
+          "seniorPayoutUsd": 184435,
+          "juniorPayoutUsd": 184435,
+          "totalVaultUsd": 368870
         },
         {
           "shockPct": 10,
           "seniorReturnPct": 10,
           "juniorReturnPct": 10,
-          "seniorPayoutUsd": 228522.25,
-          "juniorPayoutUsd": 228522.25,
-          "totalVaultUsd": 457044.5
+          "seniorPayoutUsd": 202878.5,
+          "juniorPayoutUsd": 202878.5,
+          "totalVaultUsd": 405757
         },
         {
           "shockPct": 25,
           "seniorReturnPct": 18,
           "juniorReturnPct": 32,
-          "seniorPayoutUsd": 245142.05,
-          "juniorPayoutUsd": 274226.7,
-          "totalVaultUsd": 519368.75
+          "seniorPayoutUsd": 217633.3,
+          "juniorPayoutUsd": 243454.2,
+          "totalVaultUsd": 461087.5
         },
         {
           "shockPct": 40,
           "seniorReturnPct": 18,
           "juniorReturnPct": 62,
-          "seniorPayoutUsd": 245142.05,
-          "juniorPayoutUsd": 336550.95,
-          "totalVaultUsd": 581693
+          "seniorPayoutUsd": 217633.3,
+          "juniorPayoutUsd": 298784.7,
+          "totalVaultUsd": 516418
         },
         {
           "shockPct": 60,
           "seniorReturnPct": 18,
           "juniorReturnPct": 102,
-          "seniorPayoutUsd": 245142.05,
-          "juniorPayoutUsd": 419649.95,
-          "totalVaultUsd": 664792
+          "seniorPayoutUsd": 217633.3,
+          "juniorPayoutUsd": 372558.7,
+          "totalVaultUsd": 590192
         }
       ],
       "split2To1Proof": {
@@ -398,16 +433,16 @@
       "name": "Microsoft Corporation",
       "isin": "US5949181045",
       "decimals": 8,
-      "totalSupply": 2626.00153801,
+      "totalSupply": 2753.41979479,
       "iconUrl": "https://metadata.coinbase.com/equity_icons/e90930ade985016f48816c6bd9fd1e8274b28507f4833881b3a16c77c2a3e2e7.png",
       "contractAddress": "0xB200000000000000000000Ab99cFa739E253872B",
       "multiplier": 1,
       "navFeedAddress": "0xeB10A6c9aa7E537aEd766C08c35Dae35B321b18c",
       "navSource": "Chainlink Base Mainnet",
-      "navUsd": 490.8,
-      "economicPriceUsd": 490.8,
-      "navUpdatedAt": "2026-11-30T11:37:22.000Z",
-      "chainlinkRoundId": "36893488147419104136",
+      "navUsd": 455.4823,
+      "economicPriceUsd": 455.4823,
+      "navUpdatedAt": "2026-12-07T15:34:50.000Z",
+      "chainlinkRoundId": "36893488147419104200",
       "preset": {
         "mode": "WATERFALL_TRANCHE",
         "seniorCouponBps": 45,
@@ -424,73 +459,73 @@
           "shockPct": -50,
           "seniorReturnPct": -16.67,
           "juniorReturnPct": -100,
-          "seniorPayoutUsd": 245399.99999,
+          "seniorPayoutUsd": 227741.175,
           "juniorPayoutUsd": 0,
-          "totalVaultUsd": 245399.99999
+          "totalVaultUsd": 227741.175
         },
         {
           "shockPct": -35,
           "seniorReturnPct": 0.45,
           "juniorReturnPct": -88.18,
-          "seniorPayoutUsd": 295805.15999397,
-          "juniorPayoutUsd": 23214.83999603,
-          "totalVaultUsd": 319019.99999
+          "seniorPayoutUsd": 274519.212345,
+          "juniorPayoutUsd": 21544.315155,
+          "totalVaultUsd": 296063.5275
         },
         {
           "shockPct": -20,
           "seniorReturnPct": 0.45,
           "juniorReturnPct": -50.68,
-          "seniorPayoutUsd": 295805.15999397,
-          "juniorPayoutUsd": 96834.83999603,
-          "totalVaultUsd": 392639.99999
+          "seniorPayoutUsd": 274519.212345,
+          "juniorPayoutUsd": 89866.667655,
+          "totalVaultUsd": 364385.88
         },
         {
           "shockPct": -10,
           "seniorReturnPct": 0.45,
           "juniorReturnPct": -25.68,
-          "seniorPayoutUsd": 295805.15999397,
-          "juniorPayoutUsd": 145914.83999603,
-          "totalVaultUsd": 441719.99999
+          "seniorPayoutUsd": 274519.212345,
+          "juniorPayoutUsd": 135414.902655,
+          "totalVaultUsd": 409934.115
         },
         {
           "shockPct": 0,
           "seniorReturnPct": 0.45,
-          "juniorReturnPct": -0.67,
-          "seniorPayoutUsd": 295805.15999397,
-          "juniorPayoutUsd": 194994.83999603,
-          "totalVaultUsd": 490799.99999
+          "juniorReturnPct": -0.68,
+          "seniorPayoutUsd": 274519.212345,
+          "juniorPayoutUsd": 180963.137655,
+          "totalVaultUsd": 455482.35
         },
         {
           "shockPct": 10,
           "seniorReturnPct": 0.45,
-          "juniorReturnPct": 24.32,
-          "seniorPayoutUsd": 295805.15999397,
-          "juniorPayoutUsd": 244074.83998603,
-          "totalVaultUsd": 539879.99998
+          "juniorReturnPct": 24.33,
+          "seniorPayoutUsd": 274519.212345,
+          "juniorPayoutUsd": 226511.372655,
+          "totalVaultUsd": 501030.585
         },
         {
           "shockPct": 25,
           "seniorReturnPct": 0.45,
-          "juniorReturnPct": 61.82,
-          "seniorPayoutUsd": 295805.15999397,
-          "juniorPayoutUsd": 317694.83998603,
-          "totalVaultUsd": 613499.99998
+          "juniorReturnPct": 61.83,
+          "seniorPayoutUsd": 274519.212345,
+          "juniorPayoutUsd": 294833.725155,
+          "totalVaultUsd": 569352.9375
         },
         {
           "shockPct": 40,
           "seniorReturnPct": 0.45,
-          "juniorReturnPct": 99.32,
-          "seniorPayoutUsd": 295805.15999397,
-          "juniorPayoutUsd": 391314.83998603,
-          "totalVaultUsd": 687119.99998
+          "juniorReturnPct": 99.33,
+          "seniorPayoutUsd": 274519.212345,
+          "juniorPayoutUsd": 363156.077655,
+          "totalVaultUsd": 637675.29
         },
         {
           "shockPct": 60,
           "seniorReturnPct": 0.45,
-          "juniorReturnPct": 149.32,
-          "seniorPayoutUsd": 295805.15999397,
-          "juniorPayoutUsd": 489474.83998603,
-          "totalVaultUsd": 785279.99998
+          "juniorReturnPct": 149.33,
+          "seniorPayoutUsd": 274519.212345,
+          "juniorPayoutUsd": 454252.547655,
+          "totalVaultUsd": 728771.76
         }
       ],
       "split2To1Proof": {
@@ -505,16 +540,16 @@
       "name": "Alphabet Inc.",
       "isin": "US02079K3059",
       "decimals": 8,
-      "totalSupply": 38313.90037921,
+      "totalSupply": 37225.31090708,
       "iconUrl": "https://metadata.coinbase.com/equity_icons/0e80e31df40f7c42b49a3c7f6d23c6351625d73f235aeb69006ddee9221702b0.png",
       "contractAddress": "0xb2000000000000000000002D0BA3164cc74f58B7",
       "multiplier": 1.0003771186767842,
       "navFeedAddress": "0x5bF49E0ffA937CE2FfF033c739aD7C634c4D34F2",
       "navSource": "Chainlink Base Mainnet",
-      "navUsd": 279.6057,
-      "economicPriceUsd": 279.7112,
-      "navUpdatedAt": "2026-11-30T04:10:56.000Z",
-      "chainlinkRoundId": "36893488147419104264",
+      "navUsd": 289.2103,
+      "economicPriceUsd": 289.3193,
+      "navUpdatedAt": "2026-12-07T14:42:36.000Z",
+      "chainlinkRoundId": "36893488147419104363",
       "preset": {
         "mode": "WATERFALL_TRANCHE",
         "seniorCouponBps": 50,
@@ -531,73 +566,73 @@
           "shockPct": -50,
           "seniorReturnPct": -9.09,
           "juniorReturnPct": -100,
-          "seniorPayoutUsd": 139855.57841,
+          "seniorPayoutUsd": 144659.67103,
           "juniorPayoutUsd": 0,
-          "totalVaultUsd": 139855.57841
+          "totalVaultUsd": 144659.67103
         },
         {
           "shockPct": -35,
           "seniorReturnPct": 0.5,
           "juniorReturnPct": -78.39,
-          "seniorPayoutUsd": 154610.34193778,
-          "juniorPayoutUsd": 27201.90999222,
-          "totalVaultUsd": 181812.25193
+          "seniorPayoutUsd": 159921.26632366,
+          "juniorPayoutUsd": 28136.30600634,
+          "totalVaultUsd": 188057.57233
         },
         {
           "shockPct": -20,
           "seniorReturnPct": 0.5,
           "juniorReturnPct": -45.06,
-          "seniorPayoutUsd": 154610.34193778,
-          "juniorPayoutUsd": 69158.58352222,
-          "totalVaultUsd": 223768.92546
+          "seniorPayoutUsd": 159921.26632366,
+          "juniorPayoutUsd": 71534.20731634,
+          "totalVaultUsd": 231455.47364
         },
         {
           "shockPct": -10,
           "seniorReturnPct": 0.5,
           "juniorReturnPct": -22.83,
-          "seniorPayoutUsd": 154610.34193778,
-          "juniorPayoutUsd": 97129.69920222,
-          "totalVaultUsd": 251740.04114
+          "seniorPayoutUsd": 159921.26632366,
+          "juniorPayoutUsd": 100466.14152634,
+          "totalVaultUsd": 260387.40785
         },
         {
           "shockPct": 0,
           "seniorReturnPct": 0.5,
           "juniorReturnPct": -0.61,
-          "seniorPayoutUsd": 154610.34193778,
-          "juniorPayoutUsd": 125100.81489222,
-          "totalVaultUsd": 279711.15683
+          "seniorPayoutUsd": 159921.26632366,
+          "juniorPayoutUsd": 129398.07573634,
+          "totalVaultUsd": 289319.34206
         },
         {
           "shockPct": 10,
           "seniorReturnPct": 0.5,
           "juniorReturnPct": 21.61,
-          "seniorPayoutUsd": 154610.34193778,
-          "juniorPayoutUsd": 153071.93057222,
-          "totalVaultUsd": 307682.27251
+          "seniorPayoutUsd": 159921.26632366,
+          "juniorPayoutUsd": 158330.00993634,
+          "totalVaultUsd": 318251.27626
         },
         {
           "shockPct": 25,
           "seniorReturnPct": 0.5,
           "juniorReturnPct": 54.94,
-          "seniorPayoutUsd": 154610.34193778,
-          "juniorPayoutUsd": 195028.60409222,
-          "totalVaultUsd": 349638.94603
+          "seniorPayoutUsd": 159921.26632366,
+          "juniorPayoutUsd": 201727.91124634,
+          "totalVaultUsd": 361649.17757
         },
         {
           "shockPct": 40,
           "seniorReturnPct": 0.5,
           "juniorReturnPct": 88.28,
-          "seniorPayoutUsd": 154610.34193778,
-          "juniorPayoutUsd": 236985.27762222,
-          "totalVaultUsd": 391595.61956
+          "seniorPayoutUsd": 159921.26632366,
+          "juniorPayoutUsd": 245125.81255634,
+          "totalVaultUsd": 405047.07888
         },
         {
           "shockPct": 60,
           "seniorReturnPct": 0.5,
           "juniorReturnPct": 132.72,
-          "seniorPayoutUsd": 154610.34193778,
-          "juniorPayoutUsd": 292927.50898222,
-          "totalVaultUsd": 447537.85092
+          "seniorPayoutUsd": 159921.26632366,
+          "juniorPayoutUsd": 302989.68096634,
+          "totalVaultUsd": 462910.94729
         }
       ],
       "split2To1Proof": {
@@ -612,16 +647,16 @@
       "name": "Meta Platforms Inc.",
       "isin": "US30303M1027",
       "decimals": 8,
-      "totalSupply": 9205.45474404,
+      "totalSupply": 9216.45129342,
       "iconUrl": "https://metadata.coinbase.com/equity_icons/1cedbfb3caee9498470945ff5041715b8c90921d904b3567a43bc4df82069e66.png",
       "contractAddress": "0xb2000000000000000000008bC8786B856E61707C",
       "multiplier": 1.0003137922895982,
       "navFeedAddress": "0x6526aE6797A76123638b863AeE4dD27Ba4E4b27D",
       "navSource": "Chainlink Base Mainnet",
-      "navUsd": 633.6998,
-      "economicPriceUsd": 633.8986,
-      "navUpdatedAt": "2026-11-30T09:59:00.000Z",
-      "chainlinkRoundId": "36893488147419104824",
+      "navUsd": 653.5845,
+      "economicPriceUsd": 653.7896,
+      "navUpdatedAt": "2026-12-07T15:46:08.000Z",
+      "chainlinkRoundId": "36893488147419104936",
       "preset": {
         "mode": "BUFFERED_COLLAR",
         "seniorCouponBps": 55,
@@ -638,73 +673,73 @@
           "shockPct": -50,
           "seniorReturnPct": -35,
           "juniorReturnPct": -68.33,
-          "seniorPayoutUsd": 226618.763019,
-          "juniorPayoutUsd": 90330.555891,
-          "totalVaultUsd": 316949.31891
+          "seniorPayoutUsd": 233729.7874395,
+          "juniorPayoutUsd": 93165.0201705,
+          "totalVaultUsd": 326894.80761
         },
         {
           "shockPct": -35,
           "seniorReturnPct": -20,
           "juniorReturnPct": -53.33,
-          "seniorPayoutUsd": 278915.4006375,
-          "juniorPayoutUsd": 133118.7139425,
-          "totalVaultUsd": 412034.11458
+          "seniorPayoutUsd": 287667.4306935,
+          "juniorPayoutUsd": 137295.8191965,
+          "totalVaultUsd": 424963.24989
         },
         {
           "shockPct": -20,
           "seniorReturnPct": -5,
           "juniorReturnPct": -38.33,
-          "seniorPayoutUsd": 331212.038256,
-          "juniorPayoutUsd": 175906.871994,
-          "totalVaultUsd": 507118.91025
+          "seniorPayoutUsd": 341605.0739475,
+          "juniorPayoutUsd": 181426.6182225,
+          "totalVaultUsd": 523031.69217
         },
         {
           "shockPct": -10,
           "seniorReturnPct": 0,
           "juniorReturnPct": -22.22,
-          "seniorPayoutUsd": 348644.250801,
-          "juniorPayoutUsd": 221864.523229,
-          "totalVaultUsd": 570508.77403
+          "seniorPayoutUsd": 359584.288371,
+          "juniorPayoutUsd": 228826.365319,
+          "totalVaultUsd": 588410.65369
         },
         {
           "shockPct": 0,
           "seniorReturnPct": 0,
           "juniorReturnPct": 0,
-          "seniorPayoutUsd": 348644.250801,
-          "juniorPayoutUsd": 285254.387019,
-          "totalVaultUsd": 633898.63782
+          "seniorPayoutUsd": 359584.288371,
+          "juniorPayoutUsd": 294205.326849,
+          "totalVaultUsd": 653789.61522
         },
         {
           "shockPct": 10,
           "seniorReturnPct": 10,
           "juniorReturnPct": 10,
-          "seniorPayoutUsd": 383508.67588,
-          "juniorPayoutUsd": 313779.82572,
-          "totalVaultUsd": 697288.5016
+          "seniorPayoutUsd": 395542.717207,
+          "juniorPayoutUsd": 323625.859533,
+          "totalVaultUsd": 719168.57674
         },
         {
           "shockPct": 25,
           "seniorReturnPct": 14,
           "juniorReturnPct": 38.44,
-          "seniorPayoutUsd": 397454.44591314,
-          "juniorPayoutUsd": 394918.85135686,
-          "totalVaultUsd": 792373.29727
+          "seniorPayoutUsd": 409926.08874294,
+          "juniorPayoutUsd": 407310.93027706,
+          "totalVaultUsd": 817237.01902
         },
         {
           "shockPct": 40,
           "seniorReturnPct": 14,
           "juniorReturnPct": 71.78,
-          "seniorPayoutUsd": 397454.44591314,
-          "juniorPayoutUsd": 490003.64702686,
-          "totalVaultUsd": 887458.09294
+          "seniorPayoutUsd": 409926.08874294,
+          "juniorPayoutUsd": 505379.37255706,
+          "totalVaultUsd": 915305.4613
         },
         {
           "shockPct": 60,
           "seniorReturnPct": 14,
           "juniorReturnPct": 116.22,
-          "seniorPayoutUsd": 397454.44591314,
-          "juniorPayoutUsd": 616783.37459686,
-          "totalVaultUsd": 1014237.82051
+          "seniorPayoutUsd": 409926.08874294,
+          "juniorPayoutUsd": 636137.29560706,
+          "totalVaultUsd": 1046063.38435
         }
       ],
       "split2To1Proof": {
@@ -719,16 +754,16 @@
       "name": "Anthropic, PBC",
       "isin": "US03703U1079",
       "decimals": 8,
-      "totalSupply": 14438.41949701,
+      "totalSupply": 12391.92986386,
       "iconUrl": "https://metadata.coinbase.com/equity_icons/8ab0b05f5367f9125e4c94b1c792d6c31c784dddeb42a3fcbf93b242e8f8645d.png",
       "contractAddress": "0xb20000000000000000000016e38FD364d271Ba28",
       "multiplier": 1,
       "navFeedAddress": "0xeEDc7412E991a3F2BD693eb2aC7fB0F27d4660dA",
       "navSource": "Chainlink Base Mainnet",
-      "navUsd": 97.3952,
-      "economicPriceUsd": 97.3952,
-      "navUpdatedAt": "2026-11-30T13:06:12.000Z",
-      "chainlinkRoundId": "18446744073709552604",
+      "navUsd": 118.045,
+      "economicPriceUsd": 118.045,
+      "navUpdatedAt": "2026-12-07T15:44:07.000Z",
+      "chainlinkRoundId": "18446744073709553352",
       "preset": {
         "mode": "BUFFERED_COLLAR",
         "seniorCouponBps": 60,
@@ -745,73 +780,73 @@
           "shockPct": -50,
           "seniorReturnPct": -35,
           "juniorReturnPct": -65,
-          "seniorPayoutUsd": 31653.44,
-          "juniorPayoutUsd": 17044.16,
-          "totalVaultUsd": 48697.6
+          "seniorPayoutUsd": 38364.625,
+          "juniorPayoutUsd": 20657.875,
+          "totalVaultUsd": 59022.5
         },
         {
           "shockPct": -35,
           "seniorReturnPct": -20,
           "juniorReturnPct": -50,
-          "seniorPayoutUsd": 38958.08,
-          "juniorPayoutUsd": 24348.8,
-          "totalVaultUsd": 63306.88
+          "seniorPayoutUsd": 47218,
+          "juniorPayoutUsd": 29511.25,
+          "totalVaultUsd": 76729.25
         },
         {
           "shockPct": -20,
           "seniorReturnPct": -5,
           "juniorReturnPct": -35,
-          "seniorPayoutUsd": 46262.72,
-          "juniorPayoutUsd": 31653.44,
-          "totalVaultUsd": 77916.16
+          "seniorPayoutUsd": 56071.375,
+          "juniorPayoutUsd": 38364.625,
+          "totalVaultUsd": 94436
         },
         {
           "shockPct": -10,
           "seniorReturnPct": 0,
           "juniorReturnPct": -20,
-          "seniorPayoutUsd": 48697.6,
-          "juniorPayoutUsd": 38958.08,
-          "totalVaultUsd": 87655.68
+          "seniorPayoutUsd": 59022.5,
+          "juniorPayoutUsd": 47218,
+          "totalVaultUsd": 106240.5
         },
         {
           "shockPct": 0,
           "seniorReturnPct": 0,
           "juniorReturnPct": 0,
-          "seniorPayoutUsd": 48697.6,
-          "juniorPayoutUsd": 48697.6,
-          "totalVaultUsd": 97395.2
+          "seniorPayoutUsd": 59022.5,
+          "juniorPayoutUsd": 59022.5,
+          "totalVaultUsd": 118045
         },
         {
           "shockPct": 10,
           "seniorReturnPct": 10,
           "juniorReturnPct": 10,
-          "seniorPayoutUsd": 53567.36,
-          "juniorPayoutUsd": 53567.36,
-          "totalVaultUsd": 107134.72
+          "seniorPayoutUsd": 64924.75,
+          "juniorPayoutUsd": 64924.75,
+          "totalVaultUsd": 129849.5
         },
         {
           "shockPct": 25,
           "seniorReturnPct": 15,
           "juniorReturnPct": 35,
-          "seniorPayoutUsd": 56002.24,
-          "juniorPayoutUsd": 65741.76,
-          "totalVaultUsd": 121744
+          "seniorPayoutUsd": 67875.875,
+          "juniorPayoutUsd": 79680.375,
+          "totalVaultUsd": 147556.25
         },
         {
           "shockPct": 40,
           "seniorReturnPct": 15,
           "juniorReturnPct": 65,
-          "seniorPayoutUsd": 56002.24,
-          "juniorPayoutUsd": 80351.04,
-          "totalVaultUsd": 136353.28
+          "seniorPayoutUsd": 67875.875,
+          "juniorPayoutUsd": 97387.125,
+          "totalVaultUsd": 165263
         },
         {
           "shockPct": 60,
           "seniorReturnPct": 15,
           "juniorReturnPct": 105,
-          "seniorPayoutUsd": 56002.24,
-          "juniorPayoutUsd": 99830.08,
-          "totalVaultUsd": 155832.32
+          "seniorPayoutUsd": 67875.875,
+          "juniorPayoutUsd": 120996.125,
+          "totalVaultUsd": 188872
         }
       ],
       "split2To1Proof": {
@@ -826,16 +861,16 @@
       "name": "Space Exploration Technologies Corp.",
       "isin": "US84615Q1031",
       "decimals": 8,
-      "totalSupply": 31714.21302107,
+      "totalSupply": 33172.16034515,
       "iconUrl": "https://metadata.coinbase.com/equity_icons/79fa65beabbe27c7b84a38b8f67a492793a0c203a5312c8feddc23e4b7c66b79.png",
       "contractAddress": "0xb2000000000000000000007b9fcbd005511aCBd5",
       "multiplier": 1,
       "navFeedAddress": "0x6A634B235903C4ad6376892180d6fF8612e3Fa68",
       "navSource": "Chainlink Base Mainnet",
-      "navUsd": 130.9066,
-      "economicPriceUsd": 130.9066,
-      "navUpdatedAt": "2026-11-30T12:24:02.000Z",
-      "chainlinkRoundId": "36893488147419106307",
+      "navUsd": 130.9044,
+      "economicPriceUsd": 130.9044,
+      "navUpdatedAt": "2026-12-07T15:39:48.000Z",
+      "chainlinkRoundId": "36893488147419106515",
       "preset": {
         "mode": "BUFFERED_COLLAR",
         "seniorCouponBps": 65,
@@ -852,73 +887,73 @@
           "shockPct": -50,
           "seniorReturnPct": -35,
           "juniorReturnPct": -65,
-          "seniorPayoutUsd": 42544.645,
-          "juniorPayoutUsd": 22908.655,
-          "totalVaultUsd": 65453.3
+          "seniorPayoutUsd": 42543.93,
+          "juniorPayoutUsd": 22908.27,
+          "totalVaultUsd": 65452.2
         },
         {
           "shockPct": -35,
           "seniorReturnPct": -20,
           "juniorReturnPct": -50,
-          "seniorPayoutUsd": 52362.64,
-          "juniorPayoutUsd": 32726.65,
-          "totalVaultUsd": 85089.29
+          "seniorPayoutUsd": 52361.76,
+          "juniorPayoutUsd": 32726.1,
+          "totalVaultUsd": 85087.86
         },
         {
           "shockPct": -20,
           "seniorReturnPct": -5,
           "juniorReturnPct": -35,
-          "seniorPayoutUsd": 62180.635,
-          "juniorPayoutUsd": 42544.645,
-          "totalVaultUsd": 104725.28
+          "seniorPayoutUsd": 62179.59,
+          "juniorPayoutUsd": 42543.93,
+          "totalVaultUsd": 104723.52
         },
         {
           "shockPct": -10,
           "seniorReturnPct": 0,
           "juniorReturnPct": -20,
-          "seniorPayoutUsd": 65453.3,
-          "juniorPayoutUsd": 52362.64,
-          "totalVaultUsd": 117815.94
+          "seniorPayoutUsd": 65452.2,
+          "juniorPayoutUsd": 52361.76,
+          "totalVaultUsd": 117813.96
         },
         {
           "shockPct": 0,
           "seniorReturnPct": 0,
           "juniorReturnPct": 0,
-          "seniorPayoutUsd": 65453.3,
-          "juniorPayoutUsd": 65453.3,
-          "totalVaultUsd": 130906.6
+          "seniorPayoutUsd": 65452.2,
+          "juniorPayoutUsd": 65452.2,
+          "totalVaultUsd": 130904.4
         },
         {
           "shockPct": 10,
           "seniorReturnPct": 10,
           "juniorReturnPct": 10,
-          "seniorPayoutUsd": 71998.63,
-          "juniorPayoutUsd": 71998.63,
-          "totalVaultUsd": 143997.26
+          "seniorPayoutUsd": 71997.42,
+          "juniorPayoutUsd": 71997.42,
+          "totalVaultUsd": 143994.84
         },
         {
           "shockPct": 25,
           "seniorReturnPct": 16,
           "juniorReturnPct": 34,
-          "seniorPayoutUsd": 75925.828,
-          "juniorPayoutUsd": 87707.422,
-          "totalVaultUsd": 163633.25
+          "seniorPayoutUsd": 75924.552,
+          "juniorPayoutUsd": 87705.948,
+          "totalVaultUsd": 163630.5
         },
         {
           "shockPct": 40,
           "seniorReturnPct": 16,
           "juniorReturnPct": 64,
-          "seniorPayoutUsd": 75925.828,
-          "juniorPayoutUsd": 107343.412,
-          "totalVaultUsd": 183269.24
+          "seniorPayoutUsd": 75924.552,
+          "juniorPayoutUsd": 107341.608,
+          "totalVaultUsd": 183266.16
         },
         {
           "shockPct": 60,
           "seniorReturnPct": 16,
           "juniorReturnPct": 104,
-          "seniorPayoutUsd": 75925.828,
-          "juniorPayoutUsd": 133524.732,
-          "totalVaultUsd": 209450.56
+          "seniorPayoutUsd": 75924.552,
+          "juniorPayoutUsd": 133522.488,
+          "totalVaultUsd": 209447.04
         }
       ],
       "split2To1Proof": {
@@ -933,16 +968,16 @@
       "name": "Strategy Inc.",
       "isin": "US5949724083",
       "decimals": 8,
-      "totalSupply": 24824.97804302,
+      "totalSupply": 25952.97804302,
       "iconUrl": "https://metadata.coinbase.com/equity_icons/496024423dd795f8b547ffa0668f12a1e6bf09af247534754546a1a6661c7969.png",
       "contractAddress": "0xb2000000000000000000004884b426556b92883d",
       "multiplier": 1,
       "navFeedAddress": "0xB3cE282CD188b35DA0E38D8Bc7d58e33173D202a",
       "navSource": "Chainlink Base Mainnet",
-      "navUsd": 80.045,
-      "economicPriceUsd": 80.045,
-      "navUpdatedAt": "2026-11-30T13:21:46.000Z",
-      "chainlinkRoundId": "36893488147419108280",
+      "navUsd": 65.0032,
+      "economicPriceUsd": 65.0032,
+      "navUpdatedAt": "2026-12-07T15:46:45.000Z",
+      "chainlinkRoundId": "36893488147419109029",
       "preset": {
         "mode": "BUFFERED_COLLAR",
         "seniorCouponBps": 90,
@@ -959,73 +994,73 @@
           "shockPct": -50,
           "seniorReturnPct": -25,
           "juniorReturnPct": -70.45,
-          "seniorPayoutUsd": 27015.1875,
-          "juniorPayoutUsd": 13007.3125,
-          "totalVaultUsd": 40022.5
+          "seniorPayoutUsd": 21938.596875,
+          "juniorPayoutUsd": 10563.028125,
+          "totalVaultUsd": 32501.625
         },
         {
           "shockPct": -35,
           "seniorReturnPct": -10,
           "juniorReturnPct": -55.45,
-          "seniorPayoutUsd": 32418.225,
-          "juniorPayoutUsd": 19611.025,
-          "totalVaultUsd": 52029.25
+          "seniorPayoutUsd": 26326.31625,
+          "juniorPayoutUsd": 15925.79625,
+          "totalVaultUsd": 42252.1125
         },
         {
           "shockPct": -20,
           "seniorReturnPct": 0,
           "juniorReturnPct": -36.36,
-          "seniorPayoutUsd": 36020.25,
-          "juniorPayoutUsd": 28015.75,
-          "totalVaultUsd": 64036
+          "seniorPayoutUsd": 29251.4625,
+          "juniorPayoutUsd": 22751.1375,
+          "totalVaultUsd": 52002.6
         },
         {
           "shockPct": -10,
           "seniorReturnPct": 0,
           "juniorReturnPct": -18.18,
-          "seniorPayoutUsd": 36020.25,
-          "juniorPayoutUsd": 36020.25,
-          "totalVaultUsd": 72040.5
+          "seniorPayoutUsd": 29251.4625,
+          "juniorPayoutUsd": 29251.4625,
+          "totalVaultUsd": 58502.925
         },
         {
           "shockPct": 0,
           "seniorReturnPct": 0,
           "juniorReturnPct": 0,
-          "seniorPayoutUsd": 36020.25,
-          "juniorPayoutUsd": 44024.75,
-          "totalVaultUsd": 80045
+          "seniorPayoutUsd": 29251.4625,
+          "juniorPayoutUsd": 35751.7875,
+          "totalVaultUsd": 65003.25
         },
         {
           "shockPct": 10,
           "seniorReturnPct": 10,
           "juniorReturnPct": 10,
-          "seniorPayoutUsd": 39622.275,
-          "juniorPayoutUsd": 48427.225,
-          "totalVaultUsd": 88049.5
+          "seniorPayoutUsd": 32176.60875,
+          "juniorPayoutUsd": 39326.96625,
+          "totalVaultUsd": 71503.575
         },
         {
           "shockPct": 25,
           "seniorReturnPct": 22,
           "juniorReturnPct": 27.45,
-          "seniorPayoutUsd": 43944.705,
-          "juniorPayoutUsd": 56111.545,
-          "totalVaultUsd": 100056.25
+          "seniorPayoutUsd": 35686.78425,
+          "juniorPayoutUsd": 45567.27825,
+          "totalVaultUsd": 81254.0625
         },
         {
           "shockPct": 40,
           "seniorReturnPct": 22,
           "juniorReturnPct": 54.73,
-          "seniorPayoutUsd": 43944.705,
-          "juniorPayoutUsd": 68118.295,
-          "totalVaultUsd": 112063
+          "seniorPayoutUsd": 35686.78425,
+          "juniorPayoutUsd": 55317.76575,
+          "totalVaultUsd": 91004.55
         },
         {
           "shockPct": 60,
           "seniorReturnPct": 22,
           "juniorReturnPct": 91.09,
-          "seniorPayoutUsd": 43944.705,
-          "juniorPayoutUsd": 84127.295,
-          "totalVaultUsd": 128072
+          "seniorPayoutUsd": 35686.78425,
+          "juniorPayoutUsd": 68318.41575,
+          "totalVaultUsd": 104005.2
         }
       ],
       "split2To1Proof": {
@@ -1040,16 +1075,16 @@
       "name": "Intel Corporation",
       "isin": "US4581401001",
       "decimals": 8,
-      "totalSupply": 2699.93638445,
+      "totalSupply": 3673.28145788,
       "iconUrl": "https://metadata.coinbase.com/equity_icons/cc2d84b704e34b83b5fc1f3b0e89c67e5ccc9142e666a50a5cbde261cf09e2aa.png",
       "contractAddress": "0xB2000000000000000000004AFF16039bA04bdFBc",
       "multiplier": 1,
       "navFeedAddress": "0xAB657C39bac0D5886250D70849e2E3E008F2EECB",
       "navSource": "Chainlink Base Mainnet",
-      "navUsd": 58.338,
-      "economicPriceUsd": 58.338,
-      "navUpdatedAt": "2026-11-30T12:26:12.000Z",
-      "chainlinkRoundId": "36893488147419107446",
+      "navUsd": 55.515,
+      "economicPriceUsd": 55.515,
+      "navUpdatedAt": "2026-12-07T15:43:50.000Z",
+      "chainlinkRoundId": "36893488147419107774",
       "preset": {
         "mode": "WATERFALL_TRANCHE",
         "seniorCouponBps": 60,
@@ -1066,73 +1101,73 @@
           "shockPct": -50,
           "seniorReturnPct": 0,
           "juniorReturnPct": -100,
-          "seniorPayoutUsd": 29169,
+          "seniorPayoutUsd": 27757.5,
           "juniorPayoutUsd": 0,
-          "totalVaultUsd": 29169
+          "totalVaultUsd": 27757.5
         },
         {
           "shockPct": -35,
           "seniorReturnPct": 0.6,
           "juniorReturnPct": -70.6,
-          "seniorPayoutUsd": 29344.014,
-          "juniorPayoutUsd": 8575.686,
-          "totalVaultUsd": 37919.7
+          "seniorPayoutUsd": 27924.045,
+          "juniorPayoutUsd": 8160.705,
+          "totalVaultUsd": 36084.75
         },
         {
           "shockPct": -20,
           "seniorReturnPct": 0.6,
           "juniorReturnPct": -40.6,
-          "seniorPayoutUsd": 29344.014,
-          "juniorPayoutUsd": 17326.386,
-          "totalVaultUsd": 46670.4
+          "seniorPayoutUsd": 27924.045,
+          "juniorPayoutUsd": 16487.955,
+          "totalVaultUsd": 44412
         },
         {
           "shockPct": -10,
           "seniorReturnPct": 0.6,
           "juniorReturnPct": -20.6,
-          "seniorPayoutUsd": 29344.014,
-          "juniorPayoutUsd": 23160.186,
-          "totalVaultUsd": 52504.2
+          "seniorPayoutUsd": 27924.045,
+          "juniorPayoutUsd": 22039.455,
+          "totalVaultUsd": 49963.5
         },
         {
           "shockPct": 0,
           "seniorReturnPct": 0.6,
           "juniorReturnPct": -0.6,
-          "seniorPayoutUsd": 29344.014,
-          "juniorPayoutUsd": 28993.986,
-          "totalVaultUsd": 58338
+          "seniorPayoutUsd": 27924.045,
+          "juniorPayoutUsd": 27590.955,
+          "totalVaultUsd": 55515
         },
         {
           "shockPct": 10,
           "seniorReturnPct": 0.6,
           "juniorReturnPct": 19.4,
-          "seniorPayoutUsd": 29344.014,
-          "juniorPayoutUsd": 34827.786,
-          "totalVaultUsd": 64171.8
+          "seniorPayoutUsd": 27924.045,
+          "juniorPayoutUsd": 33142.455,
+          "totalVaultUsd": 61066.5
         },
         {
           "shockPct": 25,
           "seniorReturnPct": 0.6,
           "juniorReturnPct": 49.4,
-          "seniorPayoutUsd": 29344.014,
-          "juniorPayoutUsd": 43578.486,
-          "totalVaultUsd": 72922.5
+          "seniorPayoutUsd": 27924.045,
+          "juniorPayoutUsd": 41469.705,
+          "totalVaultUsd": 69393.75
         },
         {
           "shockPct": 40,
           "seniorReturnPct": 0.6,
           "juniorReturnPct": 79.4,
-          "seniorPayoutUsd": 29344.014,
-          "juniorPayoutUsd": 52329.186,
-          "totalVaultUsd": 81673.2
+          "seniorPayoutUsd": 27924.045,
+          "juniorPayoutUsd": 49796.955,
+          "totalVaultUsd": 77721
         },
         {
           "shockPct": 60,
           "seniorReturnPct": 0.6,
           "juniorReturnPct": 119.4,
-          "seniorPayoutUsd": 29344.014,
-          "juniorPayoutUsd": 63996.786,
-          "totalVaultUsd": 93340.8
+          "seniorPayoutUsd": 27924.045,
+          "juniorPayoutUsd": 60899.955,
+          "totalVaultUsd": 88824
         }
       ],
       "split2To1Proof": {
@@ -1147,16 +1182,16 @@
       "name": "Circle Internet Group Inc.",
       "isin": "US1725731079",
       "decimals": 8,
-      "totalSupply": 3640.4313546,
+      "totalSupply": 4278.45448873,
       "iconUrl": "https://metadata.coinbase.com/equity_icons/f217835f2637739f460cc9335a59ec96011c1b9510a40cee3243aeef50eb7a45.png",
       "contractAddress": "0xB20000000000000000000019f6E7C675b73C2e4D",
       "multiplier": 1,
       "navFeedAddress": "0x0231cF2635D1E17bB5c2462cc7504Ba1fBd61f33",
       "navSource": "Chainlink Base Mainnet",
-      "navUsd": 49.185,
-      "economicPriceUsd": 49.185,
-      "navUpdatedAt": "2026-11-30T13:06:06.000Z",
-      "chainlinkRoundId": "36893488147419108071",
+      "navUsd": 46.3497,
+      "economicPriceUsd": 46.3497,
+      "navUpdatedAt": "2026-12-07T15:49:02.000Z",
+      "chainlinkRoundId": "36893488147419108593",
       "preset": {
         "mode": "WATERFALL_TRANCHE",
         "seniorCouponBps": 65,
@@ -1173,73 +1208,73 @@
           "shockPct": -50,
           "seniorReturnPct": 0,
           "juniorReturnPct": -100,
-          "seniorPayoutUsd": 24592.5,
+          "seniorPayoutUsd": 23174.8625,
           "juniorPayoutUsd": 0,
-          "totalVaultUsd": 24592.5
+          "totalVaultUsd": 23174.8625
         },
         {
           "shockPct": -35,
           "seniorReturnPct": 0.65,
           "juniorReturnPct": -70.65,
-          "seniorPayoutUsd": 24752.35125,
-          "juniorPayoutUsd": 7217.89875,
-          "totalVaultUsd": 31970.25
+          "seniorPayoutUsd": 23325.49910625,
+          "juniorPayoutUsd": 6801.82214375,
+          "totalVaultUsd": 30127.32125
         },
         {
           "shockPct": -20,
           "seniorReturnPct": 0.65,
           "juniorReturnPct": -40.65,
-          "seniorPayoutUsd": 24752.35125,
-          "juniorPayoutUsd": 14595.64875,
-          "totalVaultUsd": 39348
+          "seniorPayoutUsd": 23325.49910625,
+          "juniorPayoutUsd": 13754.28089375,
+          "totalVaultUsd": 37079.78
         },
         {
           "shockPct": -10,
           "seniorReturnPct": 0.65,
           "juniorReturnPct": -20.65,
-          "seniorPayoutUsd": 24752.35125,
-          "juniorPayoutUsd": 19514.14875,
-          "totalVaultUsd": 44266.5
+          "seniorPayoutUsd": 23325.49910625,
+          "juniorPayoutUsd": 18389.25339375,
+          "totalVaultUsd": 41714.7525
         },
         {
           "shockPct": 0,
           "seniorReturnPct": 0.65,
           "juniorReturnPct": -0.65,
-          "seniorPayoutUsd": 24752.35125,
-          "juniorPayoutUsd": 24432.64875,
-          "totalVaultUsd": 49185
+          "seniorPayoutUsd": 23325.49910625,
+          "juniorPayoutUsd": 23024.22589375,
+          "totalVaultUsd": 46349.725
         },
         {
           "shockPct": 10,
           "seniorReturnPct": 0.65,
           "juniorReturnPct": 19.35,
-          "seniorPayoutUsd": 24752.35125,
-          "juniorPayoutUsd": 29351.14875,
-          "totalVaultUsd": 54103.5
+          "seniorPayoutUsd": 23325.49910625,
+          "juniorPayoutUsd": 27659.19839375,
+          "totalVaultUsd": 50984.6975
         },
         {
           "shockPct": 25,
           "seniorReturnPct": 0.65,
           "juniorReturnPct": 49.35,
-          "seniorPayoutUsd": 24752.35125,
-          "juniorPayoutUsd": 36728.89875,
-          "totalVaultUsd": 61481.25
+          "seniorPayoutUsd": 23325.49910625,
+          "juniorPayoutUsd": 34611.65714375,
+          "totalVaultUsd": 57937.15625
         },
         {
           "shockPct": 40,
           "seniorReturnPct": 0.65,
           "juniorReturnPct": 79.35,
-          "seniorPayoutUsd": 24752.35125,
-          "juniorPayoutUsd": 44106.64875,
-          "totalVaultUsd": 68859
+          "seniorPayoutUsd": 23325.49910625,
+          "juniorPayoutUsd": 41564.11589375,
+          "totalVaultUsd": 64889.615
         },
         {
           "shockPct": 60,
           "seniorReturnPct": 0.65,
           "juniorReturnPct": 119.35,
-          "seniorPayoutUsd": 24752.35125,
-          "juniorPayoutUsd": 53943.64875,
-          "totalVaultUsd": 78696
+          "seniorPayoutUsd": 23325.49910625,
+          "juniorPayoutUsd": 50834.06089375,
+          "totalVaultUsd": 74159.56
         }
       ],
       "split2To1Proof": {
